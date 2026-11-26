@@ -27,3 +27,14 @@ Stan 26.11: wyciągnięte 20 klatek (`klatki_konkurencji.jpg`, `frames.json`). C
 | 9–10 | 7,5–8,8 s | przy otwartej lodówce, tyłem (ogon i kolce), odwraca się z uśmiechem |
 | 11–14 | 8,8–12,1 s | białe łóżko: leży na brzuchu, unosi głowę, uśmiech |
 | 15–20 | 12,1–17,0 s | na łóżku tyłem (kolce na plecach), siada, odwraca się do kamery |
+
+## Rolka konkurencji 3 – kombinezon-rekin (26.11)
+- Plik: scratchpad `proj6c/in/reel.mp4` (10,3 s, 720x1280). Klatki: `klatki_konkurencji_3_rekin.jpg`, `frames_3_rekin.json`.
+- Jedno ciągłe ujęcie, bez cięć, bez napisów. Whisper: „Thanks for watching!” (no_speech 0,48) = halucynacja, mowy brak.
+
+| Klatki | Czas | Ujęcie |
+|---|---|---|
+| 1–4 | 0–2,0 s | kamera nisko na granatowym dywanie, dziecko w szarym kombinezonie-rekinie (płetwa na kapturze, ogon) raczkuje od kamery, widać płetwę i ogon |
+| 5–8 | 2,0–4,1 s | skręca i zawraca w stronę kamery (profil z oczami i zębami na kapturze) |
+| 9–13 | 4,1–6,7 s | raczkuje prosto do kamery, kaptur-rekin z oczami i białymi zębami wypełnia kadr |
+| 14–20 | 6,7–10,3 s | dorosła ręka unosi kaptur → buzia dziecka w „paszczy” rekina, śmieje się |
