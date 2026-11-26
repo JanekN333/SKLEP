@@ -38,3 +38,16 @@ Stan 26.11: wyciągnięte 20 klatek (`klatki_konkurencji.jpg`, `frames.json`). C
 | 5–8 | 2,0–4,1 s | skręca i zawraca w stronę kamery (profil z oczami i zębami na kapturze) |
 | 9–13 | 4,1–6,7 s | raczkuje prosto do kamery, kaptur-rekin z oczami i białymi zębami wypełnia kadr |
 | 14–20 | 6,7–10,3 s | dorosła ręka unosi kaptur → buzia dziecka w „paszczy” rekina, śmieje się |
+
+## Rolka konkurencji 4 – kombinezon-miś, Kiss Cam (26.11)
+- Plik: scratchpad `proj6d/in/reel.mp4` (9,8 s, 720x1280). Klatki: `klatki_konkurencji_4_mis.jpg`, `frames_4_mis.json`.
+- Jedno ujęcie (telefon z trybun filmuje telebim), na końcu (9,7 s) czarna klatka. Dźwięk: tłum, śmiech („Ha ha ha!”, „Yeah!”).
+- Napisy: „When DAD brings the BABY to the game… 🥺🤎” (0–6 s), „Comment "BEAR" for the link… 🤎🐻” (6–9,8 s) – u nas bez.
+
+| Klatki | Czas | Ujęcie |
+|---|---|---|
+| 1–8 | 0–3 s | stadion baseballowy nocą, telebim KISS CAM (różowe serce): tata trzyma brązowego „misia”, mama obok, ludzie z telefonami na pierwszym planie |
+| 9–13 | 3–5,5 s | tata unosi „misia” wyżej – okazuje się, że to dziecko w kombinezonie-misiu |
+| 14–17 | 6–8 s | dziecko w kombinezonie podniesione do kamery, mama zakrywa usta, tłum wiwatuje i wskazuje palcem |
+| 18–19 | 8–9,5 s | zbliżenie (zoom w telefonie) na telebim: uśmiechnięta buzia w kapturze z uszami |
+| 20 | 9,7 s | czarna klatka końcowa |

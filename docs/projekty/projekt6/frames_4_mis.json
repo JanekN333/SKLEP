@@ -1,0 +1,150 @@
+{
+  "video": "reel.mp4",
+  "duration": 9.75,
+  "width": 720,
+  "height": 1280,
+  "fps": 24.0,
+  "frame_count": 20,
+  "frames": [
+    {
+      "index": 1,
+      "file": "frame_01.png",
+      "time": 0.0,
+      "end": 0.3,
+      "duration": 0.3
+    },
+    {
+      "index": 2,
+      "file": "frame_02.png",
+      "time": 0.3,
+      "end": 0.61,
+      "duration": 0.3
+    },
+    {
+      "index": 3,
+      "file": "frame_03.png",
+      "time": 0.61,
+      "end": 0.91,
+      "duration": 0.3
+    },
+    {
+      "index": 4,
+      "file": "frame_04.png",
+      "time": 0.91,
+      "end": 1.21,
+      "duration": 0.3
+    },
+    {
+      "index": 5,
+      "file": "frame_05.png",
+      "time": 1.21,
+      "end": 1.51,
+      "duration": 0.3
+    },
+    {
+      "index": 6,
+      "file": "frame_06.png",
+      "time": 1.51,
+      "end": 1.82,
+      "duration": 0.3
+    },
+    {
+      "index": 7,
+      "file": "frame_07.png",
+      "time": 1.82,
+      "end": 2.42,
+      "duration": 0.61
+    },
+    {
+      "index": 8,
+      "file": "frame_08.png",
+      "time": 2.42,
+      "end": 3.03,
+      "duration": 0.61
+    },
+    {
+      "index": 9,
+      "file": "frame_09.png",
+      "time": 3.03,
+      "end": 3.63,
+      "duration": 0.61
+    },
+    {
+      "index": 10,
+      "file": "frame_10.png",
+      "time": 3.63,
+      "end": 4.24,
+      "duration": 0.61
+    },
+    {
+      "index": 11,
+      "file": "frame_11.png",
+      "time": 4.24,
+      "end": 4.84,
+      "duration": 0.61
+    },
+    {
+      "index": 12,
+      "file": "frame_12.png",
+      "time": 4.84,
+      "end": 5.45,
+      "duration": 0.61
+    },
+    {
+      "index": 13,
+      "file": "frame_13.png",
+      "time": 5.45,
+      "end": 6.05,
+      "duration": 0.61
+    },
+    {
+      "index": 14,
+      "file": "frame_14.png",
+      "time": 6.05,
+      "end": 6.66,
+      "duration": 0.61
+    },
+    {
+      "index": 15,
+      "file": "frame_15.png",
+      "time": 6.66,
+      "end": 7.27,
+      "duration": 0.61
+    },
+    {
+      "index": 16,
+      "file": "frame_16.png",
+      "time": 7.27,
+      "end": 7.87,
+      "duration": 0.61
+    },
+    {
+      "index": 17,
+      "file": "frame_17.png",
+      "time": 7.87,
+      "end": 8.48,
+      "duration": 0.61
+    },
+    {
+      "index": 18,
+      "file": "frame_18.png",
+      "time": 8.48,
+      "end": 9.08,
+      "duration": 0.61
+    },
+    {
+      "index": 19,
+      "file": "frame_19.png",
+      "time": 9.08,
+      "end": 9.69,
+      "duration": 0.61
+    },
+    {
+      "index": 20,
+      "file": "frame_20.png",
+      "time": 9.69,
+      "end": 9.75,
+      "duration": 0.06
+    }
+  ]
+}
