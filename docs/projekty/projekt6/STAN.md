@@ -15,3 +15,15 @@ Stan 26.11: wyciągnięte 20 klatek (`klatki_konkurencji.jpg`, `frames.json`). C
 | 8–9 | 6,1–8,0 s | kombinezon leży płasko na trawie (packshot z góry, skorupa) |
 | 10–17 | 8,0–12,5 s | ogród przed domem, złota godzina: dziecko w kombinezonie stoi, kuca, siada, uśmiecha się |
 | 18–20 | 12,5–14,4 s | łódka o zachodzie, dziecko na kolanach taty |
+
+## Rolka konkurencji 2 – kombinezon-dinozaur (26.11)
+- Plik: scratchpad `proj6b/in/reel.mp4` (17,0 s, 720x1280). Klatki: `klatki_konkurencji_2_dinozaur.jpg`, `frames_2_dinozaur.json`.
+- Cięcia: 6,0 / 7,47 / 8,8 / 12,07 s. Głos „3, 2, 1, let's see how it comes out!” (0–4 s). Napis „Do NOT show this to a new MOM 🦕🥺💚” – u nas bez.
+
+| Klatki | Czas | Ujęcie |
+|---|---|---|
+| 1–6 | 0–6,0 s | HOOK identyczny jak w rolce 1: koc w żółwie, odliczanie, zerwanie → dziecko w zielonym kombinezonie-dinozaurze (kolce, zęby na kapturze) |
+| 7–8 | 6,0–7,5 s | korytarz mieszkania: dziecko-dinozaur idzie do kamery, za nim drugie dziecko w niebieskim (triceratops) |
+| 9–10 | 7,5–8,8 s | przy otwartej lodówce, tyłem (ogon i kolce), odwraca się z uśmiechem |
+| 11–14 | 8,8–12,1 s | białe łóżko: leży na brzuchu, unosi głowę, uśmiech |
+| 15–20 | 12,1–17,0 s | na łóżku tyłem (kolce na plecach), siada, odwraca się do kamery |
