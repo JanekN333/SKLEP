@@ -51,3 +51,8 @@ Stan 26.11: wyciągnięte 20 klatek (`klatki_konkurencji.jpg`, `frames.json`). C
 | 14–17 | 6–8 s | dziecko w kombinezonie podniesione do kamery, mama zakrywa usta, tłum wiwatuje i wskazuje palcem |
 | 18–19 | 8–9,5 s | zbliżenie (zoom w telefonie) na telebim: uśmiechnięta buzia w kapturze z uszami |
 | 20 | 9,7 s | czarna klatka końcowa |
+
+## Produkt (27.11)
+- Zdjęcia z AliExpress (zrzuty, przycięte): `produkt/produkt_1–5.jpg`, pasek `produkt/produkt_pasek.jpg`.
+- Kombinezon niemowlęcy z kapturem, gruby polar „teddy”: turkusowy z fioletowymi łatami, kremowy brzuszek, zamek na środku, fioletowe zakręcone rogi na kapturze, małe turkusowe „brwi” nad otworem, fioletowe kolce wzdłuż pleców, krótki ogon z kolcami, stópki zamknięte.
+- Uwaga prawna: wygląd wzorowany na postaci Disney/Pixar – w filmach i opisach nie używamy nazwy postaci ani filmu, logo ani muzyki; pokazujemy tylko „potworka”.
