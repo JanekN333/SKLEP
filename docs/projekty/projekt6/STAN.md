@@ -56,3 +56,8 @@ Stan 26.11: wyciągnięte 20 klatek (`klatki_konkurencji.jpg`, `frames.json`). C
 - Zdjęcia z AliExpress (zrzuty, przycięte): `produkt/produkt_1–5.jpg`, pasek `produkt/produkt_pasek.jpg`.
 - Kombinezon niemowlęcy z kapturem, gruby polar „teddy”: turkusowy z fioletowymi łatami, kremowy brzuszek, zamek na środku, fioletowe zakręcone rogi na kapturze, małe turkusowe „brwi” nad otworem, fioletowe kolce wzdłuż pleców, krótki ogon z kolcami, stópki zamknięte.
 - Uwaga prawna: wygląd wzorowany na postaci Disney/Pixar – w filmach i opisach nie używamy nazwy postaci ani filmu, logo ani muzyki; pokazujemy tylko „potworka”.
+
+## Produkt 2 – śpiworek-rozgwiazda (27.11) – TERAZ ROBIMY TEN
+- Zdjęcia z AliExpress (zrzuty, przycięte): `produkt_gwiazda/produkt_1–5.jpg`, pasek `produkt_gwiazda/produkt_pasek.jpg`. Wariant „patchwork (0–3M)”.
+- Ręcznie robiony na szydełku śpiworek w kształcie pięcioramiennej gwiazdy: jasnoróżowy (środek z koncentrycznym wzorem pięciokąta), spiczasty kaptur, zapięcie na 2 duże różowe guziki po lewej stronie, dwa dolne ramiona (nóżki) oliwkowo-zielone w fioletowe łaty/gwiazdki, końcówki fioletowe. Dziecko leży w środku, wystaje tylko buzia w kapturze.
+- Uwaga prawna: kolory wzorowane na postaci z kreskówki – nie używamy nazwy postaci ani bajki, logo ani muzyki; „śpiworek rozgwiazda”.
