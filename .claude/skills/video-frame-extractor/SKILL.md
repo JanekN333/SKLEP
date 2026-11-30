@@ -37,6 +37,10 @@ Fast in-shot reveals (blanket pulled off, box opened) are often NOT a scene cut:
 reveal frame by hand as `frame_03b_reveal.png` (keep the original numbering).
 
 ## 3. Verify coverage (always — look at the images yourself)
+**User's standing rule: verify very carefully, frame by frame.** Besides the scene-cut frames, always make a
+dense 8–10 fps sheet of the whole reel and read it beat by beat (every lift, step, turn, word): write a
+second-by-second timeline of what each hand/person/camera does and when each word is said (whisper word
+timestamps). Later stages copy this timeline 1:1, so missing a beat here breaks the whole reel.
 Open `contact_sheet.png` (and single frames when needed) and check:
 - first (0.0 s) and last frame present;
 - every distinct action of the reel got its own frame (e.g. the hook reaction, an object being dropped,

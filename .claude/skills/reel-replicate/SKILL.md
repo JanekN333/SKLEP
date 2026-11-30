@@ -12,6 +12,29 @@ Requires the **Higgsfield** connector (custom connector URL `https://mcp.higgsfi
 board step, the **Miro** connector. ffmpeg for stitching. If a connector is missing, tell the user how to add it
 (Settings → Connectors → Add custom connector → name + URL) and stop.
 
+**ALWAYS VERIFY FRAME BY FRAME, VERY CAREFULLY (user's standing rule — the most important one).** No frame and
+no clip ever reaches the user, the next step or Topaz without this. It saves credits and tokens; skipping it
+cost whole redo rounds. For EVERY start/end frame and EVERY clip:
+1. **Side by side with the competitor:** our frame next to the matching competitor frame (same size), and for
+   clips our 8–10 fps sheet next to the competitor's sheet of the same seconds. Check composition, camera
+   height, how big the child/person is, where it stands, light, what each hand does, and when.
+2. **Product 1:1 in close-up:** crop the product ≥2× next to the product photos (front AND back view). Check
+   every detail (e.g. face on the FRONT of the hood only, ears on the sides, vest + cord bow, colours). A wrong
+   detail = reject, even if everything else is good.
+3. **Background/props from the user's photos 1:1:** blanket pattern, fridge contents, bedding — compare with
+   the user's photos; never keep the competitor's pattern or invent "local" products the user didn't ask for.
+4. **Motion measured, not guessed:** count the beats (lifts, steps, turns) with a frame-difference / region
+   metric over time (e.g. dark pixels under a lifted blanket) and look at full-size frames at every beat.
+   "Lift and lower" means one up-AND-down per beat; check the model didn't do up…hold…down instead.
+5. **Continuity:** nothing pops in from nowhere, sizes stay the same through a reveal (the child under the
+   blanket = the child revealed), no clones, no morphing faces, no extra hands.
+6. **Audio:** whisper on every clip (vad on) and on the final mix — invented speech removed; every VO word
+   placed on its measured action frame (print a lift-vs-voice timeline and check it).
+7. Write what was checked and what failed into STAN.md; fix or re-roll BEFORE showing the user. Tell the user
+   honestly about anything that is still not 1:1.
+Never send the user a clip you have not checked this way, and never reuse an older clip the user already
+rejected just because a new one was blocked — say so instead.
+
 **Credits rule:** before every paid batch (images, re-rolls, videos) quote the cost (`get_cost: true` on one item ×
 number of items) and wait for a yes. Never resubmit a job whose outcome is unknown — check its job ID first.
 
@@ -128,7 +151,9 @@ Submit all sets with `generate_video_batch` (≤12 per call), `jobs_wait` (clips
 `show_generation_by_ids`. While clips render, prepare the voice-over (below).
 - If a submission comes back with a **preset recommendation instead of a job**, decline it and resubmit the
   same direct request (say "N submissions got intercepted by a preset recommendation — declining and resubmitting").
-- If a clip gets a **false content flag** (common with pets/kids), reword neutrally and regenerate that one.
+- If a clip gets a **content flag** (common with kids: Seedance marks realistic toddlers "nsfw"), do NOT reword
+  the prompt to slip past moderation. Report it honestly; the same frames + same prompt may be run on another
+  model the user accepts (Kling 3.0 `kling3_0` with start/end image worked for the toddler shots).
 - Frame-check at least the hook of set 1 (extract a few frames with ffmpeg): whip-pan lands on the rack,
   hand grabs the product, face stays the avatar.
 

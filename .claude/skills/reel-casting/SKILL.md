@@ -48,6 +48,8 @@ Turn the analysis into a brief and show it to the user before spending anything:
 - Cost estimate: (avatar variants) + (N backgrounds) [+ store variants] images.
 
 ## 4. Generate options
+**Verify every generated option frame by frame against the competitor frame and the product photos in
+close-up (≥2× crop, front and back) before showing it — user's standing rule, see reel-replicate.**
 Model: pick a photoreal model with `models_explore` (action `recommend`; Nano Banana Pro or Soul-type models are
 good for people). `aspect_ratio: "9:16"`. Use `generate_image_batch`, `jobs_wait`, ONE `show_generation_by_ids`.
 - **Avatar**: 4 different candidates (one prompt each, varied within the brief). Prompt base:
