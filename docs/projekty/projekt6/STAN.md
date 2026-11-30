@@ -74,3 +74,14 @@ Stan 26.11: wyciągnięte 20 klatek (`klatki_konkurencji.jpg`, `frames.json`). C
 - Whisper: bez VAD halucynacja „Dzień dobry”, z VAD brak mowy, tylko śmiech 8–10 s → dźwięk oryginalny. Podgląd: scratchpad `ogr/OGR_rekin_v1_480p.mp4`.
 - Następny krok po akceptacji: Topaz 1080p (3 kr).
 - **FINAŁ 1080p (30.11):** Topaz `44683030-61f8-4d7f-948b-e732ac8476e5` (3 kr). `ogr_rekin_final_1080p.mp4` (10 s, 24 kl./s bez konwersji, H.264 High 4.1, AAC 48 kHz, −13,9 LUFS, szczyt −1,2 dBFS; dźwięk z 480p + kompresja i limiter).
+
+## PLAN: OGR jak DINOZAUR (30.11) – czekamy na tła i opis koca
+Wzór: rolka konkurencji 2 (`klatki_konkurencji_2_dinozaur.jpg`), ruch i kadry 1:1.
+
+| # | Ujęcie | Wzór (klatki) | Zmiany użytkownika | Tło |
+|---|---|---|---|---|
+| 1 | HOOK: coś pod kocem, ręka trzyma róg, odliczanie PO POLSKU „Trzy, dwa, jeden…”, zerwanie koca → dziecko w ogrze stoi | 1–6 (0–6 s) | nowy wzór koca (poda użytkownik) | świąteczny salon z rolki ogr-rekin (media `ca685929`) |
+| 2 | korytarz: dzieci idą do kamery | 7–8 (6–7,5 s) | DWÓJKA dzieci, obie w stroju ogra, bez trzeciego | przedpokój (poda użytkownik) |
+| 3 | lodówka: tyłem przy otwartej lodówce, odwraca się z uśmiechem | 9–10 (7,5–8,8 s) | w lodówce realistyczne polskie produkty z polskimi napisami | – |
+| 4 | łóżko: stoi tyłem, siada, odwraca się do kamery | 15–20 (12,1–17 s) | ZAMIENIONE miejscami z ujęciem 5 | nowe łóżko (poda użytkownik) |
+| 5 | łóżko: leży na brzuchu, unosi głowę, uśmiech | 11–14 (8,8–12,1 s) | teraz ostatnie | nowe łóżko |
