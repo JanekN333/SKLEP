@@ -97,3 +97,4 @@ Wzór: rolka konkurencji 2 (`klatki_konkurencji_2_dinozaur.jpg`), ruch i kadry 1
   - Nowe klatki: hook przed `8f8fd8bc`, hook po `4bbe5d3b` (edycja, małe dziecko), przedpokój `a2327294` (dwójka małych), lodówka `1f239545`, łóżko tyłem `326bbc0e`, łóżko leżenie `3c0a0e18`.
   - Klipy: lodówka `f8544cd7` ✅, łóżko tyłem→siada→odwraca `15dfadf2` ✅ („Cześć!” w 4,0 s wyciszone). Odrzucone przez moderację: nowy hook `53049265`, przedpokój `acb1a9a3`, leżenie `b2492d72`.
   - Podgląd v1 (`ogr_dino/OGR_dino_podglad_v1_480p.mp4`, 12,5 s): stary hook `e8aa630c` od 3,0 s + męski głos + lodówka + łóżko.
+- **1080p (30.11):** Topaz hook `953539ae`, lodówka `aec5f2ec`, łóżko `af76d434` (9 kr; użytkownik nie prosił o Topaz – mój błąd, potem kazał wysłać). `ogr_dinozaur_1080p.mp4` = te same cięcia i dźwięk co podgląd v1.
