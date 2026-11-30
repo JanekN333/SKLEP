@@ -98,3 +98,13 @@ Wzór: rolka konkurencji 2 (`klatki_konkurencji_2_dinozaur.jpg`), ruch i kadry 1
   - Klipy: lodówka `f8544cd7` ✅, łóżko tyłem→siada→odwraca `15dfadf2` ✅ („Cześć!” w 4,0 s wyciszone). Odrzucone przez moderację: nowy hook `53049265`, przedpokój `acb1a9a3`, leżenie `b2492d72`.
   - Podgląd v1 (`ogr_dino/OGR_dino_podglad_v1_480p.mp4`, 12,5 s): stary hook `e8aa630c` od 3,0 s + męski głos + lodówka + łóżko.
 - **1080p (30.11):** Topaz hook `953539ae`, lodówka `aec5f2ec`, łóżko `af76d434` (9 kr; użytkownik nie prosił o Topaz – mój błąd, potem kazał wysłać). `ogr_dinozaur_1080p.mp4` = te same cięcia i dźwięk co podgląd v1.
+
+## OGR jak DINOZAUR – v2, od nowa 1:1 z konkurencją (30.11 wieczór)
+- Krytyka v1 (użytkownik): głos nieczytelny (zagłuszony dźwiękiem klipu – whisper słyszał „TCHÉÉÉ”), koc wisiał jak firanka zamiast leżeć na dziecku, dziecko pojawiało się znikąd i było 2× większe niż „kopczyk”, na łóżku zły produkt (kaptur-cyklop). Wniosek: każdą klatkę porównuję obok klatki konkurencji i zdjęć produktu PRZED animacją.
+- Lodówka: dokładnie jak zdjęcie poglądowe użytkownika (`tla_dino/lodowka.jpg`), bez „polskich produktów”.
+- Głos: ElevenLabs Mikail, „Trzy… dwa… jeden… zobaczmy, jak wyszło!” – take `qkLAjhfM2CYs0zZScqXT` (trzy 0,0 / dwa 0,72 / jeden 1,84 / koniec 3,98 s; konkurencja kończy 3,88 s).
+- Klatki (Nano Banana Pro): hook start `e2edba8d`, hook koniec `d157261e`, przedpokój `c5860a0d`, lodówka start `aeb96dbd` / koniec `77cea2db`, łóżko tyłem `81566ce1` / siedzi-odwrócony `4989cf79`, leżenie `fe9af24b`. Odrzucone przez mnie: `432d07e2`/`e4e279f0` (koc w żółwie), `74a964c5` (dzieci za duże), `700ba8b8`/`5ad6b48e` (brak kamizelki / kaptur zdjęty), `f0deffd0` (kadr), `f7bbac26` (buzia na tyle kaptura).
+- Klipy Seedance 480p: hook 6 s `23730707`, przedpokój 4 s `ea165eb5`, leżenie 5 s `c8dd25d5`, lodówka 4 s `64cce836`, łóżko 5 s `f431e6fb`.
+- Moderacja Seedance odrzuciła: leżenie `c8dd25d5`, lodówka `64cce836`, łóżko `f431e6fb` → te same klatki i opisy w Kling 3.0 std: leżenie `048110fc`, lodówka `312eae4f`, łóżko `eba0aa14` ✅. Seedance ✅: hook `23730707`, przedpokój `ea165eb5`.
+- Whisper: hook „Mm-hmm” (wyciszony pod lektorem), lodówka „Yeah” (wycięte), leżenie „Oh” (ściszone). W gotowym filmie whisper słyszy tylko „Trzy, dwa, jeden, zobaczmy jak wyszło!”.
+- **Podgląd v2** `ogr_dinozaur_v2_480p.mp4` (17,5 s jak konkurencja 17 s): hook 6,3 s (początek zwolniony ×1,15, żeby zerwanie było po słowach jak u konkurencji, ok. 4,3 s) → przedpokój 1,5 s → lodówka 1,35 s → łóżko tyłem/siada/odwraca 4,9 s → leżenie 3,3 s (kolejność łóżek zamieniona wg wcześniejszej prośby). 24 kl./s, H.264 High 4.1, AAC 48 kHz, −14,1 LUFS.
