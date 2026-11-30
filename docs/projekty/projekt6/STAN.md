@@ -66,3 +66,10 @@ Stan 26.11: wyciągnięte 20 klatek (`klatki_konkurencji.jpg`, `frames.json`). C
 - Kadry z filmu sprzedawcy (zrzuty, przycięte): `produkt_ogr/produkt_1–5.jpg`, pasek `produkt_ogr/produkt_pasek.jpg`. Na kadrach znak wodny sprzedawcy „squAnch” – u nas bez.
 - Pluszowy kombinezon dla dziecka 0–3 lata (wg użytkownika; na zdjęciach raczkuje/siedzi/stoi przy meblu): zielony kaptur z wyhaftowaną buzią (oczy, brwi, brązowy nos), dwie zielone „rurki” uszu po bokach, środek kaptura brązowy; kremowa koszula z zamkiem na środku, brązowa kamizelka z czarnym sznurkiem wiązanym na kokardkę, brązowy pasek w talii, brązowe spodnie, białe skarpetki.
 - Uwaga prawna: wygląd wzorowany na postaci DreamWorks – bez nazwy postaci, tytułu filmu, logo i muzyki; nazywamy „kombinezon zielony ogr/stworek”.
+
+## OGR jak REKIN – v1 (30.11)
+- Tło od użytkownika: świąteczny salon (choinka, kominek, drewniana podłoga) – media `ca685929-abab-4f18-bb56-c8f4ce5cf806`.
+- Klatka startowa (Nano Banana Pro, 2 próby = 4 kr): `87c4e2f4-55a8-47a8-93b7-d57e5b4379ac` (wybrana, `ogr_klatka_start.png`), odrzucona `1408f7ff` (za daleko).
+- Klip Seedance 2.5 480p 10 s: pierwsza próba z rolką konkurencji jako video_reference `fb5c7a02` → odrzucona przez moderację („nsfw”, prawdziwe dziecko w referencji). Druga bez referencji wideo, ruch opisany sekunda po sekundzie: `b00fbc85-23db-4757-aa0e-7d3af9f3d704` (ok. 30 kr). Klatki: `ogr_rekin_v1_klatki.jpg`.
+- Whisper: bez VAD halucynacja „Dzień dobry”, z VAD brak mowy, tylko śmiech 8–10 s → dźwięk oryginalny. Podgląd: scratchpad `ogr/OGR_rekin_v1_480p.mp4`.
+- Następny krok po akceptacji: Topaz 1080p (3 kr).
