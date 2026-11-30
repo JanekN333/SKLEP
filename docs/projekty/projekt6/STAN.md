@@ -64,5 +64,5 @@ Stan 26.11: wyciągnięte 20 klatek (`klatki_konkurencji.jpg`, `frames.json`). C
 
 ## Produkt 3 – kombinezon „zielony ogr” (30.11)
 - Kadry z filmu sprzedawcy (zrzuty, przycięte): `produkt_ogr/produkt_1–5.jpg`, pasek `produkt_ogr/produkt_pasek.jpg`. Na kadrach znak wodny sprzedawcy „squAnch” – u nas bez.
-- Pluszowy kombinezon dla małego dziecka (ok. 6–24 mies., raczkuje/siedzi/stoi przy meblu): zielony kaptur z wyhaftowaną buzią (oczy, brwi, brązowy nos), dwie zielone „rurki” uszu po bokach, środek kaptura brązowy; kremowa koszula z zamkiem na środku, brązowa kamizelka z czarnym sznurkiem wiązanym na kokardkę, brązowy pasek w talii, brązowe spodnie, białe skarpetki.
+- Pluszowy kombinezon dla dziecka 0–3 lata (wg użytkownika; na zdjęciach raczkuje/siedzi/stoi przy meblu): zielony kaptur z wyhaftowaną buzią (oczy, brwi, brązowy nos), dwie zielone „rurki” uszu po bokach, środek kaptura brązowy; kremowa koszula z zamkiem na środku, brązowa kamizelka z czarnym sznurkiem wiązanym na kokardkę, brązowy pasek w talii, brązowe spodnie, białe skarpetki.
 - Uwaga prawna: wygląd wzorowany na postaci DreamWorks – bez nazwy postaci, tytułu filmu, logo i muzyki; nazywamy „kombinezon zielony ogr/stworek”.
