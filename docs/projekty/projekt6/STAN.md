@@ -85,3 +85,10 @@ Wzór: rolka konkurencji 2 (`klatki_konkurencji_2_dinozaur.jpg`), ruch i kadry 1
 | 3 | lodówka: tyłem przy otwartej lodówce, odwraca się z uśmiechem | 9–10 (7,5–8,8 s) | w lodówce realistyczne polskie produkty z polskimi napisami | – |
 | 4 | łóżko: stoi tyłem, siada, odwraca się do kamery | 15–20 (12,1–17 s) | ZAMIENIONE miejscami z ujęciem 5 | nowe łóżko (poda użytkownik) |
 | 5 | łóżko: leży na brzuchu, unosi głowę, uśmiech | 11–14 (8,8–12,1 s) | teraz ostatnie | nowe łóżko |
+
+## OGR jak DINOZAUR – realizacja (30.11)
+- Tła od użytkownika: `tla_dino/` (koc, lodówka, łóżko, przedpokój). Polskie akcenty: biało-czerwona flaga na ścianie salonu, chorągiewka w wazonie w przedpokoju.
+- Głos mamy: ElevenLabs, głos „Ania” (`F4S1QHSHuBfGEaPzx8aN`), eleven_v4, „Trzy… dwa… jeden… zobaczmy, jak wyszło!” (trzy 0,0 / dwa 0,66 / jeden 1,84 / zobaczmy 2,64 s, 4,5 s), flow `cU65fIODS2HFBJj3E3et`.
+- Klatki (Nano Banana Pro, 7 × 2 kr): hook przed `48f65dd4`, hook po `f280cd3d` (edycja „przed”, ten sam pokój; `f60330da` odrzucona – inny pokój), przedpokój `70bf7dc8`, lodówka `ab2066c8` (polskie produkty bez marek), łóżko tyłem `1fe28485`, łóżko leżenie `410cfafe`.
+- Klipy Seedance 480p: HOOK 7 s `e8aa630c` ✅ (zerwanie ok. 4,8–5,2 s; głos od 0,4 s → `hook_glos_480p.mp4`).
+- ODRZUCONE przez moderację Higgsfield („nsfw”): przedpokój `5aa79b45`, lodówka `6d3fa6aa`, łóżko leżenie `5c3268d0`, łóżko tyłem `cfe38575`. Ponowna próba z przerobionym opisem zablokowana (nie obchodzimy moderacji). Do decyzji użytkownika.
