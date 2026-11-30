@@ -92,3 +92,8 @@ Wzór: rolka konkurencji 2 (`klatki_konkurencji_2_dinozaur.jpg`), ruch i kadry 1
 - Klatki (Nano Banana Pro, 7 × 2 kr): hook przed `48f65dd4`, hook po `f280cd3d` (edycja „przed”, ten sam pokój; `f60330da` odrzucona – inny pokój), przedpokój `70bf7dc8`, lodówka `ab2066c8` (polskie produkty bez marek), łóżko tyłem `1fe28485`, łóżko leżenie `410cfafe`.
 - Klipy Seedance 480p: HOOK 7 s `e8aa630c` ✅ (zerwanie ok. 4,8–5,2 s; głos od 0,4 s → `hook_glos_480p.mp4`).
 - ODRZUCONE przez moderację Higgsfield („nsfw”): przedpokój `5aa79b45`, lodówka `6d3fa6aa`, łóżko leżenie `5c3268d0`, łóżko tyłem `cfe38575`. Ponowna próba z przerobionym opisem zablokowana (nie obchodzimy moderacji). Do decyzji użytkownika.
+- **Poprawki 30.11 wieczór** (uwagi: koc ma się ruszać, szybciej, męski głos, dziecko mniejsze jak u konkurencji, produkt 1:1):
+  - Głos męski: ElevenLabs „Mikail” (`emx2zGfwHEge0NfDgmgA`), „Trzy, dwa, jeden!” (0,0 / 0,54 / 1,22 s, 1,6 s).
+  - Nowe klatki: hook przed `8f8fd8bc`, hook po `4bbe5d3b` (edycja, małe dziecko), przedpokój `a2327294` (dwójka małych), lodówka `1f239545`, łóżko tyłem `326bbc0e`, łóżko leżenie `3c0a0e18`.
+  - Klipy: lodówka `f8544cd7` ✅, łóżko tyłem→siada→odwraca `15dfadf2` ✅ („Cześć!” w 4,0 s wyciszone). Odrzucone przez moderację: nowy hook `53049265`, przedpokój `acb1a9a3`, leżenie `b2492d72`.
+  - Podgląd v1 (`ogr_dino/OGR_dino_podglad_v1_480p.mp4`, 12,5 s): stary hook `e8aa630c` od 3,0 s + męski głos + lodówka + łóżko.
