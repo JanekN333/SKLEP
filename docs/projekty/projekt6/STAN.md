@@ -73,3 +73,4 @@ Stan 26.11: wyciągnięte 20 klatek (`klatki_konkurencji.jpg`, `frames.json`). C
 - Klip Seedance 2.5 480p 10 s: pierwsza próba z rolką konkurencji jako video_reference `fb5c7a02` → odrzucona przez moderację („nsfw”, prawdziwe dziecko w referencji). Druga bez referencji wideo, ruch opisany sekunda po sekundzie: `b00fbc85-23db-4757-aa0e-7d3af9f3d704` (ok. 30 kr). Klatki: `ogr_rekin_v1_klatki.jpg`.
 - Whisper: bez VAD halucynacja „Dzień dobry”, z VAD brak mowy, tylko śmiech 8–10 s → dźwięk oryginalny. Podgląd: scratchpad `ogr/OGR_rekin_v1_480p.mp4`.
 - Następny krok po akceptacji: Topaz 1080p (3 kr).
+- **FINAŁ 1080p (30.11):** Topaz `44683030-61f8-4d7f-948b-e732ac8476e5` (3 kr). `ogr_rekin_final_1080p.mp4` (10 s, 24 kl./s bez konwersji, H.264 High 4.1, AAC 48 kHz, −13,9 LUFS, szczyt −1,2 dBFS; dźwięk z 480p + kompresja i limiter).
