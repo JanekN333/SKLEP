@@ -1,6 +1,7 @@
 # Stałe zasady użytkownika
 
 - **Powiadomienia na telefon (zawsze):** po zakończeniu każdego zadania i przy każdym pytaniu do użytkownika wyślij powiadomienie narzędziem `PushNotification` (krótko, po polsku, max 200 znaków: co jest gotowe albo o co pytasz).
+- **Najpierw zdjęcia, potem film (zawsze):** po wygenerowaniu klatek (startowych/końcowych) wyślij je użytkownikowi i CZEKAJ na wyraźną akceptację. Żadnej animacji/klipu wideo, dopóki użytkownik nie zaakceptuje klatek.
 - Odpowiadaj po polsku.
 - Po każdej zmianie w projekcie wideo aktualizuj tablicę Miro (`https://miro.com/app/board/uXjVESbL4Xw=`).
 - Wideo: najpierw Seedance 2.5 w 480p; Topaz 1080p tylko na wyraźną prośbę.
