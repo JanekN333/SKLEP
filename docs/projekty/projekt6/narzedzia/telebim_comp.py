@@ -51,7 +51,7 @@ def shake(t):
 
 # base crop window (phone zoomed on the cube)
 BX0, BY0, BW, BH = 334, 450, 852, 1515
-ZOOM_T0, ZOOM_T1, ZOOM_MAX = 9.8, 10.5, 1.75
+ZOOM_T0, ZOOM_T1, ZOOM_MAX = 0.0, 9.5, 1.75
 
 out = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', '1080x1920', '-r', str(FPS), '-i', '-',
                         '-c:v', 'libx264', '-crf', '16', '-preset', 'medium', '-pix_fmt', 'yuv420p', out_path], stdin=subprocess.PIPE)
