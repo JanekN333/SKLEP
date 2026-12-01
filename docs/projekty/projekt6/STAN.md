@@ -148,3 +148,9 @@ Wzór: rolka konkurencji 2 (`klatki_konkurencji_2_dinozaur.jpg`), ruch i kadry 1
 - **Podgląd v1** `ogr_swieta_v1_480p.mp4` (12,3 s jak konkurencja 12,2): hook 4,75 + łóżko 1,2 + łóżko zbliżenie 1,2 + kanapa 2,0 + sklep 3,0. Whisper: tylko „Trzy, dwa, jeden!”. −14 LUFS.
 - **Hook konkurencji 5 – analiza co 0,1 s + dźwięk co 50 ms (1.12):** głos KOBIECY (~230–280 Hz). „Three” 0,25–0,75 s → podniesienie koca 0,9–1,3 (szczyt 1,0–1,2), opada do 1,4; „Two” 1,6–2,0 → podniesienie 2,2–2,6, opada 2,7; „One” 2,65–3,1; przerwa ~1 s (ręka trzyma róg); 4,0 ręka poprawia chwyt, 4,1–4,3 szybkie zerwanie w górę i w prawo; 4,3 dziecko raczkuje (na czworakach), 4,4–4,6 podnosi się na kolana, 4,5–5,0 klęczy z szeroko rozłożonymi rękami i krzyczy z radości („łaaa”, najgłośniejszy moment 4,25–5,0); cięcie 5,0. Tylko 2 podniesienia + zerwanie. Słowo zawsze PRZED podniesieniem (~0,6 s). Górka pod kocem ~25% wysokości kadru = klęczące/raczkujące dziecko ~30% wysokości po odsłonięciu.
 - Wyceny Higgsfield: Kling 3.0 std 6 s = 12 kr, Seedance 2.5 480p 6 s = 18 kr (ale odrzuca niemowlęta), Nano Banana Pro = 2 kr/obraz.
+
+## Nowy hook świąteczny (reel 5) — klatki do akceptacji (2026-12-01)
+- Klatka końcowa (dziecko odsłonięte, klęczy, ręce szeroko, krzyk): `61494af0-d1fa-4325-9acd-25931c105737`
+- Klatka startowa (dziecko pod kocem, ręka trzyma brzeg): `042f5870-baef-470a-82fa-e98eb465ce61`
+- Podgląd: `hook_swieta_klatki_start_koniec.jpg`
+- Status: CZEKA NA AKCEPTACJĘ. Po akceptacji: Kling 3.0 std 6 s (start+end), 3 uniesienia zgrane z „Trzy/Dwa/Jeden” (męski głos Mikail), potem odkrycie + „ła”.
