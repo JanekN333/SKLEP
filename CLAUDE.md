@@ -1,0 +1,9 @@
+# Stałe zasady użytkownika
+
+- **Powiadomienia na telefon (zawsze):** po zakończeniu każdego zadania i przy każdym pytaniu do użytkownika wyślij powiadomienie narzędziem `PushNotification` (krótko, po polsku, max 200 znaków: co jest gotowe albo o co pytasz).
+- Odpowiadaj po polsku.
+- Po każdej zmianie w projekcie wideo aktualizuj tablicę Miro (`https://miro.com/app/board/uXjVESbL4Xw=`).
+- Wideo: najpierw Seedance 2.5 w 480p; Topaz 1080p tylko na wyraźną prośbę.
+- Zawsze bardzo dokładna weryfikacja klatka po klatce (szczegóły w skillu `reel-replicate`).
+- Nie obchodź moderacji przerabianiem opisów; odrzucenie zgłoś, ewentualnie ten sam opis w innym modelu (Kling 3.0).
+- Postęp i ID zapisuj w `docs/projekty/<projekt>/STAN.md`, commituj i pushuj na bieżącą gałąź.

@@ -35,6 +35,9 @@ cost whole redo rounds. For EVERY start/end frame and EVERY clip:
 Never send the user a clip you have not checked this way, and never reuse an older clip the user already
 rejected just because a new one was blocked — say so instead.
 
+**Phone notification (user's standing rule):** whenever you finish a task or ask the user a question, send a
+`PushNotification` (short, Polish, <200 chars).
+
 **Credits rule:** before every paid batch (images, re-rolls, videos) quote the cost (`get_cost: true` on one item ×
 number of items) and wait for a yes. Never resubmit a job whose outcome is unknown — check its job ID first.
 
