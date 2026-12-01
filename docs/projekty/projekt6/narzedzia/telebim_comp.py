@@ -1,4 +1,4 @@
-import numpy as np, cv2, subprocess, sys, math
+import numpy as np, cv2, subprocess, sys, math, os
 from PIL import Image
 # usage: comp.py content.mp4 out_video.mp4
 src_path, out_path = sys.argv[1], sys.argv[2]
@@ -7,6 +7,10 @@ plate = cv2.cvtColor(np.asarray(Image.open('plate2.png').convert('RGB')), cv2.CO
 PH, PW = plate.shape[:2]
 _g=(plate[:1300,:,1]>140)&(plate[:1300,:,2]<150)&(plate[:1300,:,0]<150)&(plate[:1300,:,1]>plate[:1300,:,2]+40)
 plate[:1300][_g]=(18,18,18)
+_q=np.load('quad.npy'); _x0,_y0=_q.min(0)-20; _x1,_y1=_q.max(0)+20
+_r=plate[int(_y0):int(_y1), int(_x0):int(_x1)]
+_gg=(_r[...,1]>_r[...,2]+18)&(_r[...,1]>_r[...,0]+18)
+_r[_gg]=(22,22,22)
 q = np.load('quad.npy').astype(np.float32)          # TL, BL, BR, TR
 c = q.mean(0); q = c + (q - c) * 1.022
 scr_center = q.mean(0)
@@ -28,11 +32,13 @@ mask = cv2.GaussianBlur(mask, (3, 3), 0)[..., None]
 # LED pixel grid (subtle), in screen space
 yy, xx = np.mgrid[0:SH, 0:SW]
 pitch = 5.0
-grid = (0.86 + 0.14 * (np.cos(2 * math.pi * xx / pitch) * 0.5 + 0.5) * (np.cos(2 * math.pi * yy / pitch) * 0.5 + 0.5)).astype(np.float32)[..., None]
+GA=float(os.environ.get('GRID','0.14'))
+grid = ((1-GA) + GA * (np.cos(2 * math.pi * xx / pitch) * 0.5 + 0.5) * (np.cos(2 * math.pi * yy / pitch) * 0.5 + 0.5)).astype(np.float32)[..., None]
 
 def screen_look(f):
     s = f[:, x0:x0 + cw]
-    s = cv2.resize(s, (300, 260), interpolation=cv2.INTER_AREA)          # LED panel resolution -> soft
+    PW_,PH_=[int(v) for v in os.environ.get('PANEL','300x260').split('x')]
+    s = cv2.resize(s, (PW_, PH_), interpolation=cv2.INTER_AREA)          # LED panel resolution -> soft
     s = cv2.resize(s, (SW, SH), interpolation=cv2.INTER_LINEAR).astype(np.float32)
     hsv = cv2.cvtColor(np.clip(s, 0, 255).astype(np.uint8), cv2.COLOR_BGR2HSV).astype(np.float32)
     hsv[..., 1] = np.clip(hsv[..., 1] * 1.18, 0, 255)
