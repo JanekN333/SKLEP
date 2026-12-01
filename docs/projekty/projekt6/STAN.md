@@ -153,4 +153,8 @@ Wzór: rolka konkurencji 2 (`klatki_konkurencji_2_dinozaur.jpg`), ruch i kadry 1
 - Klatka końcowa (dziecko odsłonięte, klęczy, ręce szeroko, krzyk): `61494af0-d1fa-4325-9acd-25931c105737`
 - Klatka startowa (dziecko pod kocem, ręka trzyma brzeg): `042f5870-baef-470a-82fa-e98eb465ce61`
 - Podgląd: `hook_swieta_klatki_start_koniec.jpg`
-- Status: CZEKA NA AKCEPTACJĘ. Po akceptacji: Kling 3.0 std 6 s (start+end), 3 uniesienia zgrane z „Trzy/Dwa/Jeden” (męski głos Mikail), potem odkrycie + „ła”.
+- Status: klatki ZAAKCEPTOWANE („dawaj”). Plan był: Kling 3.0 std 6 s (start+end), 3 uniesienia zgrane z „Trzy/Dwa/Jeden” (męski głos Mikail), potem odkrycie + „ła”.
+- Klip Kling 3.0 std 6 s (start+end): `d97aac78-c89c-4d6c-b292-70724dad7826` ✅. Model zrobił 2 uniesienia + szarpnięcie (ok. 4,0 s), krzyk dziecka w jego ścieżce od 4,4 s.
+- Montaż hooka (`nh/build.py`): fragmenty 0,10–1,60 / 1,95–3,45 / 1,95–3,45 (powtórzone drugie uniesienie) / 3,70–5,75, przenikanie 5 klatek w spoczynku. Początki uniesień w hooku: 0,25 / 1,46 / 2,75 s, szarpnięcie 4,35 s. Słowa Mikail (`m1.mp3`) przyłożone początkiem do początku każdego uniesienia; krzyk z Kling od 4,25 s źródła, wcześniejszy dźwięk Kling wyciszony.
+- **Podgląd v2** `ogr_swieta_v2_480p.mp4` (13,7 s): hook 6,1 + łóżko 1,2 + łóżko zbliżenie 1,2 + kanapa 2,0 + sklep 3,0. Whisper: tylko „Trzy, dwa, jeden!”. −14,4 LUFS, H.264 High 4.1, AAC 48 kHz, 24 kl./s.
+- Miro: dodany obraz podsumowania (telebim v7, święta v1, v2) – item `3458764692111971986`.
