@@ -73,7 +73,7 @@ for i, f in enumerate(frames):
     k = (z - 1) / (ZOOM_MAX - 1) if ZOOM_MAX > 1 else 0
     cx = bcx + (scr_center[0] - bcx) * k
     cy = bcy + (scr_center[1] + 40 - bcy) * k
-    dx, dy, rot = shake(t)
+    dx, dy, rot = 0.0, 0.0, 0.0  # no handheld shake (user)
     A = cv2.getRotationMatrix2D((cx, cy), rot, 1.0)
     A[0, 2] += dx; A[1, 2] += dy
     rotd = cv2.warpAffine(comp, A, (PW, PH), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
