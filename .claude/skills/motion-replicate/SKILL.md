@@ -80,3 +80,12 @@ The person's motion is not enough: candles, fire, fairy lights, TV light etc. in
 naturally for the whole clip and light the room in sync (rule in `reel-replicate` → LIVING BACKGROUND).
 Motion Control output: crop each live element and check it moves; if frozen → re-roll or fix in edit with a
 natural random flicker of the flame and its glow. Never extend a clip by reversing it if fire/candles are in it.
+
+## Costs and pitfalls (learned, projekt 7)
+- `hf_mult_motion_control` costs ~105 credits for a 15 s driver (estimate_video_cost works for it) — ALWAYS
+  quote with `estimate_video_cost` and wait for the user's yes before running it. It kept the DRIVER's framing
+  (zoomed on the fireplace, TV out of frame) instead of our start frame → unusable for a TV shot. Use it only
+  when the driver has the same framing as our frame, or crop/scale the driver to our framing first.
+- Kling 3.0 Motion Control rejected a masked 15 s driver with a realistic toddler ("Input was rejected", no
+  reason). Report it; don't rework the input to slip past it.
+- Local scripts (measure/driver/compare/apply_camera), compositing and ffmpeg are free.

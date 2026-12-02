@@ -42,3 +42,5 @@
 - Kling 3.0 Motion Control `f6d80aed` – ODRZUCONY („Input was rejected”, bez podania powodu). Nie przerabiam wejścia.
 - Te same wejścia w Higgsfield Motion Control (`hf_mult_motion_control`) `e7b97f4b-2cbd-46c0-9fd1-8a47eb750dd6` – w trakcie (długo).
 - TV na klatce B: rogi ekranu wyznaczone (`quad_B.npy`): TL(411,392) BL(424,936) BR(1442,909) TR(1460,267) w 1536×2752.
+- Higgsfield Motion Control `e7b97f4b` gotowy (15 s, 105 kr – NIE podałem kosztu przed uruchomieniem, mój błąd). Wynik nieużywalny do TV: przejął kadr z klipu wzorcowego (zbliżenie na kominek, telewizora nie ma w kadrze). Ogień się rusza, dziecko siedzi.
+- Saldo po tym: 463 kr.
