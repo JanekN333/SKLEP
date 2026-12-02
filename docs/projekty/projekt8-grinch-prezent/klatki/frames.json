@@ -135,15 +135,15 @@
    "index": 19,
    "file": "frame_19.jpg",
    "time": 11.95,
-   "end": 13.58,
-   "duration": 1.63
+   "end": 13.3,
+   "duration": 1.35
   },
   {
    "index": 20,
    "file": "frame_20.jpg",
-   "time": 13.58,
+   "time": 13.3,
    "end": 13.63,
-   "duration": 0.05
+   "duration": 0.33
   }
  ]
 }
