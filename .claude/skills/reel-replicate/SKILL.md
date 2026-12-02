@@ -57,6 +57,8 @@ its back to the camera" if the competitor sits). Before showing a frame, check s
 match? If not → regenerate, don't send. (Learned: projekt 7 – two rounds wasted on a far side shot and a
 standing toddler while the competitor's child sits.)
 
+**Motion 1:1 tool:** use the `motion-replicate` skill (measure → driver clip → Kling 3.0 Motion Control → camera drift in edit → motion-curve comparison) whenever a person must move like the competitor's.
+
 **EVERY MOVEMENT = COMPETITOR'S 1:1, unless the user asks to change it (user's standing rule).** No "natural"
 extra motion invented by me, Seedance or Kling: the person/child does exactly what the competitor's person does,
 when they do it, how far and how fast (stands still = stands still; a sway = the same sway at the same seconds;
