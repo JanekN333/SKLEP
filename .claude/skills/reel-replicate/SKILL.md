@@ -46,6 +46,17 @@ motion, nothing changed by the upscale). Crop ≥2× next to the photos (front A
 every clip, not only the first. Any mismatch = reject and redo, even if the rest is perfect; never call a
 frame "OK" without this check. Write the result of the check into STAN.md.
 
+**FRAMING AND POSE = COMPETITOR'S, unless the user says otherwise (user's standing rule).** Every generated
+frame copies the competitor's frame 1:1 in: camera distance and height, angle (straight-on vs side), how much of
+the frame the key object takes (e.g. TV almost full width), where the person stands in the frame, and the
+person's POSE (sitting / standing / kneeling / lying, which way they face, arm and head position). The user's
+background only supplies the room/decor, never the framing. If the background photo is shot from far/side,
+still reframe to the competitor's camera. Always pass the competitor frame as image 1 and write the layout in
+percentages (edges of the TV, the person's top/bottom) plus the exact pose ("toddler SITTING on the floor with
+its back to the camera" if the competitor sits). Before showing a frame, check side by side: framing AND pose
+match? If not → regenerate, don't send. (Learned: projekt 7 – two rounds wasted on a far side shot and a
+standing toddler while the competitor's child sits.)
+
 **Frames first, then video (user's standing rule):** after generating start/end frames, send them to the user
 (side by side with the competitor frames) and WAIT for explicit approval. Never animate any clip before the user
 approved its frames.
