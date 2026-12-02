@@ -12,3 +12,9 @@
 - Połączone w kolejności f59 → bf7 (ciągłość ruchu), 24 kl./s, 15,98 s, z oryginalnym dźwiękiem → scratchpad `proj8/tv/tv_src.mp4`.
 - Czeka na: tło + telewizor od użytkownika (albo dobór przeze mnie), potem klatki z dzieckiem w kostiumie Ogra do akceptacji, potem wklejenie obrazu w TV (warp perspektywy + wygląd ekranu + poświata na pokój).
 - Nowa zasada w skillach/CLAUDE.md: produkt zawsze 1:1, każde narzędzie, bardzo dokładna weryfikacja.
+
+## Klatka startowa (2026-12-02)
+- Tło od użytkownika (świąteczny salon z TV) `c5e1199f`, kadr konkurencji `be1b35a2`, produkt `a808c993` (tył), `857ef1e0` (przód), `2a385d1b` (kaptur).
+- Odrzucone: `e43456fb` (kaptur zsunięty), `41f64848`, `3a85476e`, `a7878a10` (kadr z daleka/bokiem – użytkownik: „kadr ma być jak u konkurencji”).
+- Kandydat: `c09c36a9-ff0d-4ec4-b2d1-11d2652b7ef8` – TV na ~75% szerokości u góry, dziecko tyłem z prawej na dole. Produkt sprawdzony z tyłu: kaptur na głowie, uszy po bokach, brązowa kamizelka na plecach, brązowy pasek w talii, kremowa góra, brązowe spodnie – zgodne. Drugi wariant `3558c7ad` jeszcze się generował.
+- Status: CZEKA NA AKCEPTACJĘ.
