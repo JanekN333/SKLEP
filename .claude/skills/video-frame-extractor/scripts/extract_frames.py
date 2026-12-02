@@ -97,8 +97,8 @@ def main():
     ap.add_argument("--max-gap", type=float, default=2.5, help="add a frame if a beat is longer than this")
     ap.add_argument("--dedupe", type=int, default=12, help="max 16x16 hash distance treated as duplicate (0 = off)")
     ap.add_argument("--cols", type=int, default=4)
-    ap.add_argument("--count", type=int, default=20,
-                    help="exact number of frames to output (default 20, user rule); 0 = natural count")
+    ap.add_argument("--count", type=int, default=50,
+                    help="exact number of frames to output (default 50, user rule); 0 = natural count")
     a = ap.parse_args()
 
     video = os.path.abspath(a.video)

@@ -1,0 +1,360 @@
+{
+ "video": "reel.mp4",
+ "duration": 13.63,
+ "width": 720,
+ "height": 1280,
+ "fps": 30.0,
+ "frame_count": 50,
+ "frames": [
+  {
+   "index": 1,
+   "file": "frame_01.jpg",
+   "time": 0.0,
+   "end": 0.38,
+   "duration": 0.38
+  },
+  {
+   "index": 2,
+   "file": "frame_02.jpg",
+   "time": 0.38,
+   "end": 0.76,
+   "duration": 0.38
+  },
+  {
+   "index": 3,
+   "file": "frame_03.jpg",
+   "time": 0.76,
+   "end": 1.13,
+   "duration": 0.38
+  },
+  {
+   "index": 4,
+   "file": "frame_04.jpg",
+   "time": 1.13,
+   "end": 1.51,
+   "duration": 0.38
+  },
+  {
+   "index": 5,
+   "file": "frame_05.jpg",
+   "time": 1.51,
+   "end": 1.89,
+   "duration": 0.38
+  },
+  {
+   "index": 6,
+   "file": "frame_06.jpg",
+   "time": 1.89,
+   "end": 2.27,
+   "duration": 0.38
+  },
+  {
+   "index": 7,
+   "file": "frame_07.jpg",
+   "time": 2.27,
+   "end": 2.64,
+   "duration": 0.38
+  },
+  {
+   "index": 8,
+   "file": "frame_08.jpg",
+   "time": 2.64,
+   "end": 3.02,
+   "duration": 0.38
+  },
+  {
+   "index": 9,
+   "file": "frame_09.jpg",
+   "time": 3.02,
+   "end": 3.34,
+   "duration": 0.32
+  },
+  {
+   "index": 10,
+   "file": "frame_10.jpg",
+   "time": 3.34,
+   "end": 3.65,
+   "duration": 0.32
+  },
+  {
+   "index": 11,
+   "file": "frame_11.jpg",
+   "time": 3.65,
+   "end": 3.97,
+   "duration": 0.32
+  },
+  {
+   "index": 12,
+   "file": "frame_12.jpg",
+   "time": 3.97,
+   "end": 4.29,
+   "duration": 0.32
+  },
+  {
+   "index": 13,
+   "file": "frame_13.jpg",
+   "time": 4.29,
+   "end": 4.6,
+   "duration": 0.32
+  },
+  {
+   "index": 14,
+   "file": "frame_14.jpg",
+   "time": 4.6,
+   "end": 4.92,
+   "duration": 0.32
+  },
+  {
+   "index": 15,
+   "file": "frame_15.jpg",
+   "time": 4.92,
+   "end": 5.24,
+   "duration": 0.32
+  },
+  {
+   "index": 16,
+   "file": "frame_16.jpg",
+   "time": 5.24,
+   "end": 5.55,
+   "duration": 0.32
+  },
+  {
+   "index": 17,
+   "file": "frame_17.jpg",
+   "time": 5.55,
+   "end": 5.8,
+   "duration": 0.25
+  },
+  {
+   "index": 18,
+   "file": "frame_18.jpg",
+   "time": 5.8,
+   "end": 6.05,
+   "duration": 0.25
+  },
+  {
+   "index": 19,
+   "file": "frame_19.jpg",
+   "time": 6.05,
+   "end": 6.3,
+   "duration": 0.25
+  },
+  {
+   "index": 20,
+   "file": "frame_20.jpg",
+   "time": 6.3,
+   "end": 6.55,
+   "duration": 0.25
+  },
+  {
+   "index": 21,
+   "file": "frame_21.jpg",
+   "time": 6.55,
+   "end": 6.76,
+   "duration": 0.21
+  },
+  {
+   "index": 22,
+   "file": "frame_22.jpg",
+   "time": 6.76,
+   "end": 6.97,
+   "duration": 0.21
+  },
+  {
+   "index": 23,
+   "file": "frame_23.jpg",
+   "time": 6.97,
+   "end": 7.18,
+   "duration": 0.21
+  },
+  {
+   "index": 24,
+   "file": "frame_24.jpg",
+   "time": 7.18,
+   "end": 7.39,
+   "duration": 0.21
+  },
+  {
+   "index": 25,
+   "file": "frame_25.jpg",
+   "time": 7.39,
+   "end": 7.59,
+   "duration": 0.21
+  },
+  {
+   "index": 26,
+   "file": "frame_26.jpg",
+   "time": 7.59,
+   "end": 7.8,
+   "duration": 0.21
+  },
+  {
+   "index": 27,
+   "file": "frame_27.jpg",
+   "time": 7.8,
+   "end": 8.01,
+   "duration": 0.21
+  },
+  {
+   "index": 28,
+   "file": "frame_28.jpg",
+   "time": 8.01,
+   "end": 8.22,
+   "duration": 0.21
+  },
+  {
+   "index": 29,
+   "file": "frame_29.jpg",
+   "time": 8.22,
+   "end": 8.44,
+   "duration": 0.22
+  },
+  {
+   "index": 30,
+   "file": "frame_30.jpg",
+   "time": 8.44,
+   "end": 8.65,
+   "duration": 0.22
+  },
+  {
+   "index": 31,
+   "file": "frame_31.jpg",
+   "time": 8.65,
+   "end": 8.87,
+   "duration": 0.22
+  },
+  {
+   "index": 32,
+   "file": "frame_32.jpg",
+   "time": 8.87,
+   "end": 9.09,
+   "duration": 0.22
+  },
+  {
+   "index": 33,
+   "file": "frame_33.jpg",
+   "time": 9.09,
+   "end": 9.32,
+   "duration": 0.23
+  },
+  {
+   "index": 34,
+   "file": "frame_34.jpg",
+   "time": 9.32,
+   "end": 9.55,
+   "duration": 0.23
+  },
+  {
+   "index": 35,
+   "file": "frame_35.jpg",
+   "time": 9.55,
+   "end": 9.77,
+   "duration": 0.22
+  },
+  {
+   "index": 36,
+   "file": "frame_36.jpg",
+   "time": 9.77,
+   "end": 9.99,
+   "duration": 0.22
+  },
+  {
+   "index": 37,
+   "file": "frame_37.jpg",
+   "time": 9.99,
+   "end": 10.2,
+   "duration": 0.22
+  },
+  {
+   "index": 38,
+   "file": "frame_38.jpg",
+   "time": 10.2,
+   "end": 10.42,
+   "duration": 0.22
+  },
+  {
+   "index": 39,
+   "file": "frame_39.jpg",
+   "time": 10.42,
+   "end": 10.8,
+   "duration": 0.38
+  },
+  {
+   "index": 40,
+   "file": "frame_40.jpg",
+   "time": 10.8,
+   "end": 11.19,
+   "duration": 0.38
+  },
+  {
+   "index": 41,
+   "file": "frame_41.jpg",
+   "time": 11.19,
+   "end": 11.57,
+   "duration": 0.38
+  },
+  {
+   "index": 42,
+   "file": "frame_42.jpg",
+   "time": 11.57,
+   "end": 11.95,
+   "duration": 0.38
+  },
+  {
+   "index": 43,
+   "file": "frame_43.jpg",
+   "time": 11.95,
+   "end": 12.16,
+   "duration": 0.2
+  },
+  {
+   "index": 44,
+   "file": "frame_44.jpg",
+   "time": 12.16,
+   "end": 12.36,
+   "duration": 0.2
+  },
+  {
+   "index": 45,
+   "file": "frame_45.jpg",
+   "time": 12.36,
+   "end": 12.56,
+   "duration": 0.2
+  },
+  {
+   "index": 46,
+   "file": "frame_46.jpg",
+   "time": 12.56,
+   "end": 12.77,
+   "duration": 0.2
+  },
+  {
+   "index": 47,
+   "file": "frame_47.jpg",
+   "time": 12.77,
+   "end": 12.97,
+   "duration": 0.2
+  },
+  {
+   "index": 48,
+   "file": "frame_48.jpg",
+   "time": 12.97,
+   "end": 13.17,
+   "duration": 0.2
+  },
+  {
+   "index": 49,
+   "file": "frame_49.jpg",
+   "time": 13.17,
+   "end": 13.58,
+   "duration": 0.41
+  },
+  {
+   "index": 50,
+   "file": "frame_50.jpg",
+   "time": 13.58,
+   "end": 13.63,
+   "duration": 0.05
+  }
+ ]
+}
