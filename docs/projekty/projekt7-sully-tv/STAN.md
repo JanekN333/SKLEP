@@ -31,3 +31,7 @@
 - Sprawdzone: obie siedzą tyłem, ten sam pokój i kadr co zaakceptowana klatka stojąca; produkt od tyłu zgodny (kaptur z uszami, brązowa kamizelka, kremowe boki, brązowy pasek, brązowe spodnie).
 - Różnica vs konkurencja: nogi wyciągnięte w lewo (widać stopy), u konkurencji nogi schowane z przodu; dziecko trochę bardziej w prawo niż u konkurencji (szczególnie w 2).
 - Status: czeka na decyzję użytkownika.
+
+## Klatki z kominkiem (tło 2 od użytkownika `d6f5faad`) – 2026-12-02
+- A `b331a195` (ciasny kadr, TV ~83%, dziecko duże ~45%), B `cf4fc019` (szeroki – odrzucony przeze mnie), C `539b0a24` (jak A, dziecko też duże), D `d82e6615` (dziecko ~30% jak u konkurencji, ale TV ucięty z prawej i widok bardziej z boku).
+- Produkt we wszystkich od tyłu zgodny (kaptur z uszami, kamizelka, kremowe boki, pasek, brązowe spodnie). Porównanie: `kominek_klatki_ABCD_vs_konkurencja.jpg`. Czeka na wybór użytkownika.
