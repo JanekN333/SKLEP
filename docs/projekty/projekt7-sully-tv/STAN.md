@@ -55,3 +55,8 @@
   2. Opóźnienie dziecka o 0,8 s zrobiłem zatrzymaniem pierwszej klatki → po 0,8 s dziecko nagle rusza (przeskok).
   3. Ruch z Higgsfield Motion Control nie jest 1:1 (porównanie: NIE 1:1) – mimo to wysłałem film. Błąd: werdykt NIE 1:1 = nie wysyłać.
 - Wyceny (nic nie uruchomione): Seedance 2.5 480p 12 s = 36 kr, Kling 3.0 std 10 s = 20 kr, Higgsfield Motion Control 15 s ≈ 105 kr.
+- **Film v3 `ogr_tv_kominek_v3.mp4`** (12,0 s, 720×1280, 24 kl./s, H.264 High 4.1, AAC 48 kHz, −14,4 LUFS). Koszt: Seedance 2.5 480p 12 s `59132352-3ca2-4780-8a29-966a33eea0df` = 36 kr (zgoda użytkownika).
+  - Cała scena z jednego klipu (dziecko + ogień + świeczki razem) – bez wycinania, więc bez migających uszu i przeskoków. Ruch głowy wg rozpisanego (6 kl./s) ruchu konkurencji: głowa lekko w lewo → obrót do TV ok. 2,5–3 s, ciało nieruchome.
+  - Żywe elementy zmierzone: ogień 0,82, świeczki 0,54 (ruszają się), TV 7,3.
+  - TV (`tv3_montaz.py`): rogi ekranu śledzone w każdej klatce i wygładzone (kamera drga 2–6 px), film użytkownika cały z pasami (2,17:1 w 16:9), podniesiona czerń (pasy ciemnoszare), spadek jasności do brzegów, przebicie podświetlenia przy krawędziach, lekko mniejsze nasycenie i chłodniejszy odcień, bloom jasnych miejsc, delikatna mora, odblask szyby + 8% odbicia pokoju, światło z ekranu na ścianę/gzyms/dziecko, wspólne ziarno.
+  - Długość 12 s (Seedance max wyceniony 12 s), u konkurencji 15 s.
