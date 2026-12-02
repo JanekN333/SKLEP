@@ -5,6 +5,8 @@ description: Replicate a person's (or child's / pet's) movement from a competito
 
 # Motion replicate (ruch 1:1 jak u konkurencji)
 
+**COST = ASK FIRST, ALWAYS (user's hardest rule).** Before EVERY paid call (image, video, motion control, upscale, audio; retries and fallback models included) get the price (`estimate_video_cost` / `estimate_image_cost`; if a tool can't quote, say the price is unknown), tell the user, and WAIT for an explicit yes to that cost. "rób", "dawaj" or picking a frame is NOT approval of a cost. (Learned: 105 credits spent on motion control without asking.)
+
 Goal: our person moves EXACTLY like the competitor's — same moves, same seconds, same size and speed, nothing
 invented, totally natural. Talk to the user in Polish. Follow the standing rules from CLAUDE.md (frames first,
 push notification, STAN.md, Miro, product 1:1, verify frame by frame).

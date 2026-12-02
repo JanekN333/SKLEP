@@ -5,6 +5,8 @@ description: Pick a BETTER avatar and better backgrounds than the competitor's r
 
 # Reel casting
 
+**COST = ASK FIRST, ALWAYS (user's hardest rule).** Before EVERY paid call (image, video, motion control, upscale, audio; retries and fallback models included) get the price (`estimate_video_cost` / `estimate_image_cost`; if a tool can't quote, say the price is unknown), tell the user, and WAIT for an explicit yes to that cost. "rób", "dawaj" or picking a frame is NOT approval of a cost. (Learned: 105 credits spent on motion control without asking.)
+
 Sits between `video-frame-extractor` and `reel-replicate`:
 **extract frames → casting (this skill) → replicate → Miro → animate.**
 Goal: the replica should look *better* than the original — product pops more, person fits the audience,
