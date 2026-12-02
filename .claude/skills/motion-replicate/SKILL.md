@@ -5,6 +5,8 @@ description: Replicate a person's (or child's / pet's) movement from a competito
 
 # Motion replicate (ruch 1:1 jak u konkurencji)
 
+**User's rules (override everything below):** NEVER use or propose Higgsfield Motion Control (`hf_mult_motion_control`) — the user rejected it. Model order: Seedance 2.5 480p first; only if Seedance refuses or fails → Kling 3.0 (incl. Kling 3.0 Motion Control `motion_control` only with cost approval).
+
 **COST = ASK FIRST, ALWAYS (user's hardest rule).** Before EVERY paid call (image, video, motion control, upscale, audio; retries and fallback models included) get the price (`estimate_video_cost` / `estimate_image_cost`; if a tool can't quote, say the price is unknown), tell the user, and WAIT for an explicit yes to that cost. "rób", "dawaj" or picking a frame is NOT approval of a cost. (Learned: 105 credits spent on motion control without asking.)
 
 Goal: our person moves EXACTLY like the competitor's — same moves, same seconds, same size and speed, nothing
@@ -46,7 +48,7 @@ Primary: Higgsfield `motion_control` (Kling 3.0 Motion Control):
 - `scene_control: "image"` = background from OUR frame (always).
 - Length = driver length; keep the driver ≤ the needed seconds.
 Fallbacks (say which one you use and why):
-- `generate_video` model `hf_mult_motion_control` (image role `image`, exactly one video role `video`).
+- (Higgsfield Motion Control `hf_mult_motion_control` — FORBIDDEN by the user, never use or offer it.)
 - If both refuse a realistic child (moderation): report it, do not reword; then image-to-video (Seedance 2.5
   480p, then Kling 3.0) with the motion script from step 1 pasted with exact seconds + "no other movement",
   and check it with step 6 — re-roll if it fails.

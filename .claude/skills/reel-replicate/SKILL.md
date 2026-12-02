@@ -5,6 +5,8 @@ description: Replicate a viral product reel beat-for-beat with the user's own av
 
 # Reel replicate
 
+**Model order (user's rule):** Seedance 2.5 480p first, Kling 3.0 only when Seedance refuses or fails. Never use or propose Higgsfield Motion Control.
+
 **COST = ASK FIRST, ALWAYS (user's hardest rule).** Before EVERY paid call (image, video, motion control, upscale, audio; retries and fallback models included) get the price (`estimate_video_cost` / `estimate_image_cost`; if a tool can't quote, say the price is unknown), tell the user, and WAIT for an explicit yes to that cost. "rób", "dawaj" or picking a frame is NOT approval of a cost. (Learned: 105 credits spent on motion control without asking.)
 
 Pipeline that turns the frames of a competitor reel into N new reels (one per background) featuring the

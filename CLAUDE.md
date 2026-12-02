@@ -5,7 +5,8 @@
 - **Najpierw zdjęcia, potem film (zawsze):** po wygenerowaniu klatek (startowych/końcowych) wyślij je użytkownikowi i CZEKAJ na wyraźną akceptację. Żadnej animacji/klipu wideo, dopóki użytkownik nie zaakceptuje klatek.
 - Odpowiadaj po polsku.
 - Po każdej zmianie w projekcie wideo aktualizuj tablicę Miro (`https://miro.com/app/board/uXjVESbL4Xw=`).
-- Wideo: najpierw Seedance 2.5 w 480p; Topaz 1080p tylko na wyraźną prośbę.
+- Wideo: ZAWSZE najpierw Seedance 2.5 w 480p; dopiero gdy Seedance nie da rady (odrzucenie/zły wynik) – Kling 3.0. Topaz 1080p tylko na wyraźną prośbę.
+- **Nie używaj i nie proponuj Higgsfield Motion Control (`hf_mult_motion_control`)** – użytkownik go nie chce.
 - Zawsze bardzo dokładna weryfikacja klatka po klatce (szczegóły w skillu `reel-replicate`).
 - Nie obchodź moderacji przerabianiem opisów; odrzucenie zgłoś, ewentualnie ten sam opis w innym modelu (Kling 3.0).
 - Postęp i ID zapisuj w `docs/projekty/<projekt>/STAN.md`, commituj i pushuj na bieżącą gałąź.
