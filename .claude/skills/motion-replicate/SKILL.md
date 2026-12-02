@@ -74,3 +74,9 @@ If their camera is static, ours stays static (no shake added).
   normalisation, so look at the SHAPE of the curves, not absolute values.
 - Ping-pong / looping a short clip to fill time breaks 1:1 if the competitor keeps moving — make the driver
   as long as the needed shot instead.
+
+## Living background (always)
+The person's motion is not enough: candles, fire, fairy lights, TV light etc. in our frame must keep moving
+naturally for the whole clip and light the room in sync (rule in `reel-replicate` → LIVING BACKGROUND).
+Motion Control output: crop each live element and check it moves; if frozen → re-roll or fix in edit with a
+natural random flicker of the flame and its glow. Never extend a clip by reversing it if fire/candles are in it.

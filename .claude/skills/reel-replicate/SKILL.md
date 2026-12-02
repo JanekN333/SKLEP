@@ -70,6 +70,26 @@ generating: overlay our motion curve on the competitor's curve and compare sheet
 turning around, arm waving, camera moves) → reject/re-roll or fix in edit. It must look exactly like the
 competitor's and totally natural.
 
+**LIVING BACKGROUND — the whole scene is real, not a half-moving picture (user's standing rule).** Every
+element that moves in real life must move naturally in every clip: candle flames flicker and sway, fireplace /
+campfire fire dances and its light pulses on nearby walls and faces, fairy lights and tree lights glow (and
+twinkle if they are that type), TV light changes with the picture, curtains/plants move only if there is
+draught, steam rises, water ripples, snow/rain falls, pets breathe. Light from these sources must change the
+lighting of the room around them in sync (flicker on walls, cabinet, the person). Nothing that should live may
+be frozen while the person moves, and nothing should move that wouldn't (walls, furniture, static decor).
+How:
+1. Before animating, list every live element in the start frame (candles, fire, lights, TV, window) and write
+   each one into the video prompt ("the two candle flames on the cabinet flicker naturally all the time, the
+   fireplace fire moves, its warm light pulses on the wall…").
+2. After generating, check each one: crop it and measure frame-to-frame change over the whole clip (a flame
+   region with ~0 change = frozen); look at a dense sheet. Also check that light on the walls follows the source.
+3. If frozen or fake → re-roll; for small elements it may be fixed in edit with a real flame/fire loop or a
+   natural random flicker of the flame + its glow (never a regular blinking pattern).
+4. In edits never reverse or ping-pong a clip with fire/candles/people in it (backwards flames look fake);
+   loop only with a forward cross-fade or generate the full length. Freeze-frames are forbidden when anything
+   in the frame should live.
+Write the check (which elements, moving yes/no) into STAN.md.
+
 **Frames first, then video (user's standing rule):** after generating start/end frames, send them to the user
 (side by side with the competitor frames) and WAIT for explicit approval. Never animate any clip before the user
 approved its frames.
