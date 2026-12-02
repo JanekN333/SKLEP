@@ -10,3 +10,4 @@
 - Postęp i ID zapisuj w `docs/projekty/<projekt>/STAN.md`, commituj i pushuj na bieżącą gałąź.
 - **Produkt zawsze 1:1 z prawdziwym (każde narzędzie):** każdy obraz/klip/upscale/montaż z produktem bardzo dokładnie sprawdzaj ze zdjęciami produktu pod każdym względem (kształt, kolory, materiał, detale, proporcje, rozmiar, spójność w ruchu). Szczegóły w skillu `reel-replicate`.
 - **Kadr i poza jak u konkurencji (jeśli nie powiem inaczej):** odległość i wysokość kamery, kąt, wielkość obiektów w kadrze, miejsce postaci i jej poza (siedzi/stoi/klęczy, w którą stronę patrzy) 1:1 z konkurencją. Tło od użytkownika daje tylko wnętrze, nie kadr. Sprawdzaj przed wysłaniem klatki.
+- **Każdy ruch 1:1 jak u konkurencji (jeśli nie każę zmienić):** żadnych dodatkowych „naturalnych” ruchów wymyślonych przeze mnie ani przez model. Najpierw zmierz ruch u konkurencji (sekunda po sekundzie), potem odtwórz go dokładnie i porównaj krzywe ruchu.

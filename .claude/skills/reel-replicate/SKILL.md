@@ -57,6 +57,17 @@ its back to the camera" if the competitor sits). Before showing a frame, check s
 match? If not → regenerate, don't send. (Learned: projekt 7 – two rounds wasted on a far side shot and a
 standing toddler while the competitor's child sits.)
 
+**EVERY MOVEMENT = COMPETITOR'S 1:1, unless the user asks to change it (user's standing rule).** No "natural"
+extra motion invented by me, Seedance or Kling: the person/child does exactly what the competitor's person does,
+when they do it, how far and how fast (stands still = stands still; a sway = the same sway at the same seconds;
+a head turn = same direction, same second). Before animating: measure the competitor's motion (tracking /
+frame-difference of the person's region at 10 fps, plus a dense sheet) and write a second-by-second motion
+script; put that script with timings into the prompt and add "no other movement". Prefer copying the motion
+straight from the competitor's clip (motion-control / motion transfer) when the model supports it. After
+generating: overlay our motion curve on the competitor's curve and compare sheets; anything extra (walking,
+turning around, arm waving, camera moves) → reject/re-roll or fix in edit. It must look exactly like the
+competitor's and totally natural.
+
 **Frames first, then video (user's standing rule):** after generating start/end frames, send them to the user
 (side by side with the competitor frames) and WAIT for explicit approval. Never animate any clip before the user
 approved its frames.
