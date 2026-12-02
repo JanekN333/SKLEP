@@ -35,6 +35,17 @@ cost whole redo rounds. For EVERY start/end frame and EVERY clip:
 Never send the user a clip you have not checked this way, and never reuse an older clip the user already
 rejected just because a new one was blocked — say so instead.
 
+**PRODUCT MUST MATCH THE REAL PRODUCT — ALWAYS, WHATEVER TOOL (user's standing rule).** Every image, frame,
+clip, upscale (Topaz), composite or edit that shows the product — Nano Banana, Seedance, Kling, Topaz, ffmpeg/
+OpenCV compositing, anything — gets a very careful product check against ALL product photos before it goes
+anywhere. Check every aspect of the real-world look: shape and cut, colours and shades, fabric/texture (fleece,
+knit, shine), every detail and its position (e.g. ogre hood: face on the front only, ears on the sides; vest +
+cord bow; cuffs, zip, seams, prints, logos), proportions and true size on the person/child, how it sits and
+folds, and that it stays identical through the whole clip (no morphing, no detail appearing/disappearing in
+motion, nothing changed by the upscale). Crop ≥2× next to the photos (front AND back), check several frames of
+every clip, not only the first. Any mismatch = reject and redo, even if the rest is perfect; never call a
+frame "OK" without this check. Write the result of the check into STAN.md.
+
 **Frames first, then video (user's standing rule):** after generating start/end frames, send them to the user
 (side by side with the competitor frames) and WAIT for explicit approval. Never animate any clip before the user
 approved its frames.

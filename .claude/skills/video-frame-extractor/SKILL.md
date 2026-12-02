@@ -72,3 +72,5 @@ Also note any on-screen text overlay (hook text, CTA) — reel-replicate needs i
 - The frame numbers you report are the IDs the user will use later ("do all frames except 4, 7, 8, 12, 15").
   Never renumber after reporting.
 - Keep `frames.json`: reel-replicate uses `duration` to set clip lengths.
+
+**Produkt 1:1 zawsze (stała zasada):** każde zdjęcie, klatka, klip, upscale i montaż z produktem – niezależnie od narzędzia – bardzo dokładnie porównaj ze wszystkimi zdjęciami produktu (kształt, kolory, materiał, każdy detal i jego miejsce, proporcje, rozmiar, spójność przez cały klip). Niezgodność = odrzuć i popraw.

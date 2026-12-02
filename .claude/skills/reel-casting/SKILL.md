@@ -87,3 +87,5 @@ After reel-replicate finishes, offer to compare the competitor reel and the new 
 If the user wants real references (e.g. from Pinterest), give 5–8 ready search phrases built from the brief
 ("aesthetic minimalist bedroom morning light vertical", "cozy beige living room fireplace", …) and wait for
 them to drop the images; then continue with step 5 using those uploads.
+
+**Produkt 1:1 zawsze (stała zasada):** każde zdjęcie, klatka, klip, upscale i montaż z produktem – niezależnie od narzędzia – bardzo dokładnie porównaj ze wszystkimi zdjęciami produktu (kształt, kolory, materiał, każdy detal i jego miejsce, proporcje, rozmiar, spójność przez cały klip). Niezgodność = odrzuć i popraw.
