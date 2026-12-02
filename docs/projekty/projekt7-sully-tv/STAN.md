@@ -18,3 +18,10 @@
 - Odrzucone: `e43456fb` (kaptur zsunięty), `41f64848`, `3a85476e`, `a7878a10` (kadr z daleka/bokiem – użytkownik: „kadr ma być jak u konkurencji”).
 - Kandydat: `c09c36a9-ff0d-4ec4-b2d1-11d2652b7ef8` – TV na ~75% szerokości u góry, dziecko tyłem z prawej na dole. Produkt sprawdzony z tyłu: kaptur na głowie, uszy po bokach, brązowa kamizelka na plecach, brązowy pasek w talii, kremowa góra, brązowe spodnie – zgodne. Drugi wariant `3558c7ad` jeszcze się generował.
 - Status: CZEKA NA AKCEPTACJĘ.
+
+## Film v1 (2026-12-02)
+- Klatka zaakceptowana („jest ok”, dziecko stoi – wyjątkowo zostaje). Zasady dopisane: kadr, poza i ruch zawsze 1:1 z konkurencją.
+- Ruch u konkurencji zmierzony (śledzenie postaci 10 kl./s): dziecko praktycznie nieruchome, przesunięcia < 1% kadru, jedyny ruch – minimalny obrót głowy z lekko w lewo na wprost ok. 1,5–4,5 s.
+- Seedance 2.5 480p 8 s `834e5a4e-5937-4e7b-8f31-4c98a57dce8b` (24 kr) ✅: głowa obraca się ok. 2,5–4 s, potem bez ruchu; brak dodatkowych ruchów; ekran TV czarny i nieruchomy (pozycja co do piksela). Produkt w całym klipie zgodny (kaptur z uszami, kamizelka, pasek, spodnie).
+- Montaż `tv_comp.py`: klip do 16 s (0–8 s + odbicie nieruchomej części 4,5–8 s), materiał użytkownika przycięty do 16:9 i wklejony w ekran z perspektywą (cienka czarna ramka zostaje), miękkość matrycy LCD, odblask szyby, światło z ekranu na ścianę/szafkę/dziecko zmienia się razem z obrazem. Dźwięk = dźwięk z klipów użytkownika.
+- `ogr_tv_v1_480p.mp4` – 720×1280, 16,0 s, 24 kl./s, H.264 High 4.1, AAC 48 kHz, −14,2 LUFS.
