@@ -25,3 +25,9 @@
 - Seedance 2.5 480p 8 s `834e5a4e-5937-4e7b-8f31-4c98a57dce8b` (24 kr) ✅: głowa obraca się ok. 2,5–4 s, potem bez ruchu; brak dodatkowych ruchów; ekran TV czarny i nieruchomy (pozycja co do piksela). Produkt w całym klipie zgodny (kaptur z uszami, kamizelka, pasek, spodnie).
 - Montaż `tv_comp.py`: klip do 16 s (0–8 s + odbicie nieruchomej części 4,5–8 s), materiał użytkownika przycięty do 16:9 i wklejony w ekran z perspektywą (cienka czarna ramka zostaje), miękkość matrycy LCD, odblask szyby, światło z ekranu na ścianę/szafkę/dziecko zmienia się razem z obrazem. Dźwięk = dźwięk z klipów użytkownika.
 - `ogr_tv_v1_480p.mp4` – 720×1280, 16,0 s, 24 kl./s, H.264 High 4.1, AAC 48 kHz, −14,2 LUFS.
+
+## Klatki v2 – dziecko siedzi (2026-12-02)
+- `8f2bcd94-144f-41e4-978e-5c462cac7a8f` (1) i `68f754e4-9732-4db6-8c4c-ef79f069a244` (2) – zlecone przed „stop”, pokazane na prośbę użytkownika.
+- Sprawdzone: obie siedzą tyłem, ten sam pokój i kadr co zaakceptowana klatka stojąca; produkt od tyłu zgodny (kaptur z uszami, brązowa kamizelka, kremowe boki, brązowy pasek, brązowe spodnie).
+- Różnica vs konkurencja: nogi wyciągnięte w lewo (widać stopy), u konkurencji nogi schowane z przodu; dziecko trochę bardziej w prawo niż u konkurencji (szczególnie w 2).
+- Status: czeka na decyzję użytkownika.
