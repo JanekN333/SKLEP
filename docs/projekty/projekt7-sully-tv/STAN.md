@@ -35,3 +35,10 @@
 ## Klatki z kominkiem (tło 2 od użytkownika `d6f5faad`) – 2026-12-02
 - A `b331a195` (ciasny kadr, TV ~83%, dziecko duże ~45%), B `cf4fc019` (szeroki – odrzucony przeze mnie), C `539b0a24` (jak A, dziecko też duże), D `d82e6615` (dziecko ~30% jak u konkurencji, ale TV ucięty z prawej i widok bardziej z boku).
 - Produkt we wszystkich od tyłu zgodny (kaptur z uszami, kamizelka, kremowe boki, pasek, brązowe spodnie). Porównanie: `kominek_klatki_ABCD_vs_konkurencja.jpg`. Czeka na wybór użytkownika.
+
+## Film v2 – klatka B + ruch 1:1 (2026-12-02)
+- Użytkownik wybrał klatkę B `cf4fc019` („rób B”).
+- Klip wzorcowy (motion-replicate/make_driver): 15 s konkurencji, widoczne tylko dziecko (TV/napis zamalowane) → `30727ab5-696d-48f4-a09b-c6f639f1798b`.
+- Kling 3.0 Motion Control `f6d80aed` – ODRZUCONY („Input was rejected”, bez podania powodu). Nie przerabiam wejścia.
+- Te same wejścia w Higgsfield Motion Control (`hf_mult_motion_control`) `e7b97f4b-2cbd-46c0-9fd1-8a47eb750dd6` – w trakcie (długo).
+- TV na klatce B: rogi ekranu wyznaczone (`quad_B.npy`): TL(411,392) BL(424,936) BR(1442,909) TR(1460,267) w 1536×2752.
