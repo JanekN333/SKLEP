@@ -51,7 +51,7 @@ def main():
         elif rr > oo * 1.8 and rr > 1.3: note = '  <-- WE ARE FROZEN (missing motion)'; flags.append(s)
         print(f'{s:>2}-{s+1}  {rr:9.2f}  {oo:6.2f}   {fr:>20}   {fo:>16}{note}')
     ok = corr >= 0.6 and abs(lag) <= 0.25 and not flags
-    print(f'\nbest lag {lag:+.1f} s (positive = ours is late), correlation {corr:.2f}, flagged seconds {flags}')
+    print(f'\nbest lag {lag:+.1f} s (positive = ours is EARLY → delay ours by lag), correlation {corr:.2f}, flagged seconds {flags}')
     print('VERDICT:', 'OK – motion matches' if ok else 'NOT 1:1 – fix (re-roll / retime / edit) before showing the user')
     # plot
     W, H = 1400, 420; img = Image.new('RGB', (W, H), 'white'); d = ImageDraw.Draw(img)
