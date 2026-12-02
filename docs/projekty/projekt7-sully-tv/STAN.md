@@ -50,3 +50,8 @@
   - Żywe elementy zmierzone: ogień w kominku rusza się (4,0), świeczki migoczą (2,1), obraz TV (10), ściana stoi (0,14).
   - Poprawione artefakty: cień starego kaptura, plama na dywanie, błyszczący ślad przy uchu (faktura dywanu na podłodze). Produkt zgodny w całym klipie.
   - Błąd w compare_motion.py (odwrócony opis znaku przesunięcia) poprawiony.
+- **v2 ODRZUCONY przez użytkownika** (uszy pojawiają się/znikają, przeskoki, ruch nie jak u konkurencji). Przyczyny (sprawdzone):
+  1. Mój krok usuwający pomarańczowe piksele paleniska z maski wycinał też oświetlone ogniem uszy – w 281 z 361 klatek, różnie w każdej → uszy migały.
+  2. Opóźnienie dziecka o 0,8 s zrobiłem zatrzymaniem pierwszej klatki → po 0,8 s dziecko nagle rusza (przeskok).
+  3. Ruch z Higgsfield Motion Control nie jest 1:1 (porównanie: NIE 1:1) – mimo to wysłałem film. Błąd: werdykt NIE 1:1 = nie wysyłać.
+- Wyceny (nic nie uruchomione): Seedance 2.5 480p 12 s = 36 kr, Kling 3.0 std 10 s = 20 kr, Higgsfield Motion Control 15 s ≈ 105 kr.
