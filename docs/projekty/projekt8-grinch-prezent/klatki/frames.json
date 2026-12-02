@@ -1,0 +1,149 @@
+{
+ "video": "reel.mp4",
+ "duration": 13.63,
+ "width": 720,
+ "height": 1280,
+ "frame_count": 20,
+ "frames": [
+  {
+   "index": 1,
+   "file": "frame_01.jpg",
+   "time": 0.0,
+   "end": 0.76,
+   "duration": 0.76
+  },
+  {
+   "index": 2,
+   "file": "frame_02.jpg",
+   "time": 0.76,
+   "end": 1.51,
+   "duration": 0.75
+  },
+  {
+   "index": 3,
+   "file": "frame_03.jpg",
+   "time": 1.51,
+   "end": 2.27,
+   "duration": 0.76
+  },
+  {
+   "index": 4,
+   "file": "frame_04.jpg",
+   "time": 2.27,
+   "end": 3.02,
+   "duration": 0.75
+  },
+  {
+   "index": 5,
+   "file": "frame_05.jpg",
+   "time": 3.02,
+   "end": 3.65,
+   "duration": 0.63
+  },
+  {
+   "index": 6,
+   "file": "frame_06.jpg",
+   "time": 3.65,
+   "end": 4.29,
+   "duration": 0.64
+  },
+  {
+   "index": 7,
+   "file": "frame_07.jpg",
+   "time": 4.29,
+   "end": 4.92,
+   "duration": 0.63
+  },
+  {
+   "index": 8,
+   "file": "frame_08.jpg",
+   "time": 4.92,
+   "end": 5.55,
+   "duration": 0.63
+  },
+  {
+   "index": 9,
+   "file": "frame_09.jpg",
+   "time": 5.55,
+   "end": 6.05,
+   "duration": 0.5
+  },
+  {
+   "index": 10,
+   "file": "frame_10.jpg",
+   "time": 6.05,
+   "end": 6.55,
+   "duration": 0.5
+  },
+  {
+   "index": 11,
+   "file": "frame_11.jpg",
+   "time": 6.55,
+   "end": 7.39,
+   "duration": 0.84
+  },
+  {
+   "index": 12,
+   "file": "frame_12.jpg",
+   "time": 7.39,
+   "end": 7.75,
+   "duration": 0.36
+  },
+  {
+   "index": 13,
+   "file": "frame_13.jpg",
+   "time": 7.75,
+   "end": 8.22,
+   "duration": 0.47
+  },
+  {
+   "index": 14,
+   "file": "frame_14.jpg",
+   "time": 8.22,
+   "end": 9.09,
+   "duration": 0.87
+  },
+  {
+   "index": 15,
+   "file": "frame_15.jpg",
+   "time": 9.09,
+   "end": 9.55,
+   "duration": 0.46
+  },
+  {
+   "index": 16,
+   "file": "frame_16.jpg",
+   "time": 9.55,
+   "end": 10.42,
+   "duration": 0.87
+  },
+  {
+   "index": 17,
+   "file": "frame_17.jpg",
+   "time": 10.42,
+   "end": 11.19,
+   "duration": 0.77
+  },
+  {
+   "index": 18,
+   "file": "frame_18.jpg",
+   "time": 11.19,
+   "end": 11.95,
+   "duration": 0.76
+  },
+  {
+   "index": 19,
+   "file": "frame_19.jpg",
+   "time": 11.95,
+   "end": 13.58,
+   "duration": 1.63
+  },
+  {
+   "index": 20,
+   "file": "frame_20.jpg",
+   "time": 13.58,
+   "end": 13.63,
+   "duration": 0.05
+  }
+ ]
+}
