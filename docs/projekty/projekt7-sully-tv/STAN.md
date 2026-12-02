@@ -60,3 +60,4 @@
   - Żywe elementy zmierzone: ogień 0,82, świeczki 0,54 (ruszają się), TV 7,3.
   - TV (`tv3_montaz.py`): rogi ekranu śledzone w każdej klatce i wygładzone (kamera drga 2–6 px), film użytkownika cały z pasami (2,17:1 w 16:9), podniesiona czerń (pasy ciemnoszare), spadek jasności do brzegów, przebicie podświetlenia przy krawędziach, lekko mniejsze nasycenie i chłodniejszy odcień, bloom jasnych miejsc, delikatna mora, odblask szyby + 8% odbicia pokoju, światło z ekranu na ścianę/gzyms/dziecko, wspólne ziarno.
   - Długość 12 s (Seedance max wyceniony 12 s), u konkurencji 15 s.
+- Topaz 1080p (zgoda użytkownika, szac. 3–6 kr): wgrany v3 `712ae196` → zadanie `8fe99303-a6af-479f-b884-4e9d29ba36de` – długo w kolejce Higgsfield.
