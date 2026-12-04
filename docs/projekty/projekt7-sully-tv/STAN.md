@@ -61,3 +61,4 @@
   - TV (`tv3_montaz.py`): rogi ekranu śledzone w każdej klatce i wygładzone (kamera drga 2–6 px), film użytkownika cały z pasami (2,17:1 w 16:9), podniesiona czerń (pasy ciemnoszare), spadek jasności do brzegów, przebicie podświetlenia przy krawędziach, lekko mniejsze nasycenie i chłodniejszy odcień, bloom jasnych miejsc, delikatna mora, odblask szyby + 8% odbicia pokoju, światło z ekranu na ścianę/gzyms/dziecko, wspólne ziarno.
   - Długość 12 s (Seedance max wyceniony 12 s), u konkurencji 15 s.
 - Topaz 1080p (zgoda użytkownika, szac. 3–6 kr): wgrany v3 `712ae196` → zadanie `8fe99303-a6af-479f-b884-4e9d29ba36de` – długo w kolejce Higgsfield.
+- **Topaz 1080p gotowy** (`8fe99303`): `ogr_tv_kominek_v3_1080p.mp4` – 1080×1920, 12,0 s, H.264 High 4.1, 24 kl./s, dźwięk z v3 bez zmian (−14,4 LUFS). Sprawdzone klatki 1/6/11 s i zbliżenie dziecka: kostium, ogień, świeczki i obraz w TV bez zmian po powiększeniu.
