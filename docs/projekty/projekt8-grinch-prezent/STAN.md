@@ -9,3 +9,7 @@
 ## 50 klatek (2026-12-02, nowa stała zasada użytkownika: 50 zamiast 20)
 - `klatki50/` – 50 klatek co ok. 0,2–0,4 s (+ arkusz, frames.json). Upadek z jeździka złapany (7,59 i 7,80 s). Końcówka 11,95–13,58 s to 8 prawie identycznych czarnych klatek z napisem (zostawione, żeby było równo 50).
 - Skill video-frame-extractor: domyślnie `--count 50`.
+
+## Skrócona wersja (2026-12-05)
+- Użytkownik: film będzie tylko do 8,9 s (nowy plik = pierwsze 8,9 s tego samego reela: dom → galeria → jeździk, kończy się, gdy dziecko stoi przy jeździku).
+- Z `klatki50/` usunięte klatki 33–50 (9,09–13,58 s: komoda, raczkowanie, czarna plansza). Zostaje 32 klatki (0,00–8,87 s), numeracja bez zmian. Nowy arkusz i frames.json.

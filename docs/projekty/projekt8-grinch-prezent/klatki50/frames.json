@@ -1,10 +1,10 @@
 {
- "video": "reel.mp4",
- "duration": 13.63,
+ "video": "reel_8.9s.mp4",
+ "duration": 8.91,
  "width": 720,
  "height": 1280,
  "fps": 30.0,
- "frame_count": 50,
+ "frame_count": 32,
  "frames": [
   {
    "index": 1,
@@ -227,134 +227,8 @@
    "index": 32,
    "file": "frame_32.jpg",
    "time": 8.87,
-   "end": 9.09,
-   "duration": 0.22
-  },
-  {
-   "index": 33,
-   "file": "frame_33.jpg",
-   "time": 9.09,
-   "end": 9.32,
-   "duration": 0.23
-  },
-  {
-   "index": 34,
-   "file": "frame_34.jpg",
-   "time": 9.32,
-   "end": 9.55,
-   "duration": 0.23
-  },
-  {
-   "index": 35,
-   "file": "frame_35.jpg",
-   "time": 9.55,
-   "end": 9.77,
-   "duration": 0.22
-  },
-  {
-   "index": 36,
-   "file": "frame_36.jpg",
-   "time": 9.77,
-   "end": 9.99,
-   "duration": 0.22
-  },
-  {
-   "index": 37,
-   "file": "frame_37.jpg",
-   "time": 9.99,
-   "end": 10.2,
-   "duration": 0.22
-  },
-  {
-   "index": 38,
-   "file": "frame_38.jpg",
-   "time": 10.2,
-   "end": 10.42,
-   "duration": 0.22
-  },
-  {
-   "index": 39,
-   "file": "frame_39.jpg",
-   "time": 10.42,
-   "end": 10.8,
-   "duration": 0.38
-  },
-  {
-   "index": 40,
-   "file": "frame_40.jpg",
-   "time": 10.8,
-   "end": 11.19,
-   "duration": 0.38
-  },
-  {
-   "index": 41,
-   "file": "frame_41.jpg",
-   "time": 11.19,
-   "end": 11.57,
-   "duration": 0.38
-  },
-  {
-   "index": 42,
-   "file": "frame_42.jpg",
-   "time": 11.57,
-   "end": 11.95,
-   "duration": 0.38
-  },
-  {
-   "index": 43,
-   "file": "frame_43.jpg",
-   "time": 11.95,
-   "end": 12.16,
-   "duration": 0.2
-  },
-  {
-   "index": 44,
-   "file": "frame_44.jpg",
-   "time": 12.16,
-   "end": 12.36,
-   "duration": 0.2
-  },
-  {
-   "index": 45,
-   "file": "frame_45.jpg",
-   "time": 12.36,
-   "end": 12.56,
-   "duration": 0.2
-  },
-  {
-   "index": 46,
-   "file": "frame_46.jpg",
-   "time": 12.56,
-   "end": 12.77,
-   "duration": 0.2
-  },
-  {
-   "index": 47,
-   "file": "frame_47.jpg",
-   "time": 12.77,
-   "end": 12.97,
-   "duration": 0.2
-  },
-  {
-   "index": 48,
-   "file": "frame_48.jpg",
-   "time": 12.97,
-   "end": 13.17,
-   "duration": 0.2
-  },
-  {
-   "index": 49,
-   "file": "frame_49.jpg",
-   "time": 13.17,
-   "end": 13.58,
-   "duration": 0.41
-  },
-  {
-   "index": 50,
-   "file": "frame_50.jpg",
-   "time": 13.58,
-   "end": 13.63,
-   "duration": 0.05
+   "end": 8.91,
+   "duration": 0.04
   }
  ]
 }
