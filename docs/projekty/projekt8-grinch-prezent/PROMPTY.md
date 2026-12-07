@@ -18,26 +18,26 @@ COSTUME (keep 100% identical in every image and video): a one-piece fluffy plush
 
 Referencje: image 1 = zdjęcie salonu (choinka, TV, komoda), image 2 = selfie awatara, image 3 = klatka konkurencji nr 1 (kadr i poza), image 4 = klatka konkurencji nr 7 (koniec).
 
-### 1A – klatka startowa
+### 1A – klatka startowa (sam strój, bez dziecka – jak u konkurencji)
 ```
-Photorealistic vertical 9:16 phone photo, evening, POV of a person sitting on a sofa: their legs in red-and-green tartan pajama trousers stretch away from the camera along the bottom of the frame, exactly like image 3. Room: exactly the living room from image 1 – the decorated Christmas tree with warm white fairy lights, gold and white baubles, the white fluted TV cabinet with frosted garland and gold reindeer, the wall-mounted TV, herringbone oak floor, beige sofa with red bow pillow; on the TV cabinet a small Polish flag (white top, red bottom) on a short stick in a little holder. In the middle of the frame, about 1.5 m from the camera, the man from image 2 (same face, hair, beard, build) wearing a red Christmas pajama set with a white Nordic pattern stands and holds a 12-month-old toddler under the arms in front of him, toddler facing the camera with legs dangling. Toddler wears: [COSTUME]. Lighting: warm 2700K light from the tree lights and the table lamp, soft fill from the ceiling light, toddler and man lit from the left side by the tree, soft contact shadows on the floor, slight phone wide-angle distortion, natural noise. No text.
+Photorealistic vertical 9:16 phone photo, evening, POV of a person sitting on a sofa: their legs in red-and-green tartan pajama trousers stretch away from the camera along the bottom of the frame, exactly like image 3. Room: exactly the living room from image 1 – the decorated Christmas tree with warm white fairy lights, gold and white baubles, the white fluted TV cabinet with frosted garland and gold reindeer, the wall-mounted TV, herringbone oak floor, beige sofa with red bow pillow; on the TV cabinet a small Polish flag (white top, red bottom) on a short stick in a little holder. In the middle of the frame, about 1.5 m from the camera, the man from image 2 (same face, hair, beard, build) wearing a red Christmas pajama set with a white Nordic pattern stands and holds up an EMPTY toddler costume by its shoulders in front of him like a puppet, facing the camera – NO child inside, the hood is empty and hangs open, the empty sleeves and legs dangle down. The costume: [COSTUME]. Lighting: warm 2700K light from the tree lights and the table lamp, soft fill from the ceiling light, the costume and the man lit from the left side by the tree, soft contact shadows on the floor, slight phone wide-angle distortion, natural noise. No baby, no text.
 ```
 
-### 1B – klatka końcowa
+### 1B – klatka końcowa (sam strój leży na nogach)
 ```
-Same room, same camera position and the same tartan-pajama legs in the foreground as the start frame, composition exactly like image 4: the toddler in [COSTUME] now lies on its back on the tartan legs right in front of the camera, arms and legs spread, happy face visible, the hood on; the man from image 2 in the red Christmas pajama leans over from behind with both hands near the toddler. Christmas tree lights glowing, Polish flag on the TV cabinet still visible. Same warm lighting, consistent shadows on the pajama fabric and the toddler. Photorealistic phone photo, no text.
+Same room, same camera position and the same tartan-pajama legs in the foreground as the start frame, composition exactly like image 4: the EMPTY toddler costume [COSTUME] now lies flat and spread out on the tartan legs right in front of the camera – arms and legs of the costume spread wide, the empty hood with the embroidered face at the top, NO child inside; the man from image 2 in the red Christmas pajama leans over from behind and straightens the costume with both hands. Christmas tree lights glowing, Polish flag on the TV cabinet still visible. Same warm lighting, soft shadows of the costume folds on the pajama fabric. Photorealistic phone photo, no baby, no text.
 ```
 
 ### 1-WIDEO (Seedance 2.5, 480p, 4 s, start = 1A, end = 1B)
 ```
-Handheld phone POV from the sofa, slight natural shake. 0.0-1.0 s: the man holds the toddler upright in front of him, the toddler kicks its legs. 1.0-1.6 s: he steps forward and swings the toddler gently down toward the camera. 1.6-2.2 s: the toddler lands softly on its back on the tartan-pajama legs. 2.2-4.0 s: the toddler lies with arms and legs spread and giggles, the man leans over and straightens the hood. Christmas tree fairy lights twinkle softly the whole time, the TV picture keeps playing. Costume stays exactly the same in every frame. No other people, no text, natural realistic motion.
+Handheld phone POV from the sofa, slight natural shake. 0.0-1.0 s: the man holds the empty costume up by the shoulders and makes it "dance" a little, the empty legs swing. 1.0-1.6 s: he steps forward toward the camera and lowers the costume. 1.6-2.2 s: he lays the empty costume down flat onto the tartan-pajama legs. 2.2-4.0 s: he spreads its arms and legs wide and smooths the hood, the costume lies still. The costume stays EMPTY the whole time – no baby appears. Christmas tree fairy lights twinkle softly the whole time, the TV picture keeps playing. Costume exactly the same in every frame, realistic soft fabric movement, no text.
 ```
 
 ---
 
 ## KLIP 2 – galeria handlowa (3,0–6,3 s)
 
-Referencje: image 1 = klatka konkurencji nr 9, image 2 = klatka 1A (kostium), image 3 = klatka konkurencji nr 20.
+Referencje: image 1 = klatka konkurencji nr 9, image 2 = klatka 1B (kostium – w galerii już na dziecku), image 3 = klatka konkurencji nr 20.
 
 ### 2A – klatka startowa
 ```
@@ -58,7 +58,7 @@ Handheld phone following the toddler from behind at walking pace. The toddler in
 
 ## KLIP 3 – jeździk (6,5–8,9 s)
 
-Referencje: image 1 = klatka konkurencji nr 21, image 2 = klatka 1A (kostium), image 3 = klatka konkurencji nr 32.
+Referencje: image 1 = klatka konkurencji nr 21, image 2 = klatka 1B (kostium – w galerii już na dziecku), image 3 = klatka konkurencji nr 32.
 
 ### 3A – klatka startowa
 ```
@@ -79,7 +79,7 @@ Handheld phone close to the floor, slight natural shake. 0.0-0.9 s: the toddler 
 
 ## Wskazówki, żeby wyszło „jak wcześniej”
 - W każdym prompcie zamień `[COSTUME]` na pełny opis kostiumu z góry – zawsze ten sam tekst.
-- Po wygenerowaniu 1A użyj jej jako referencji kostiumu (image 2) we wszystkich kolejnych obrazach – kostium zostanie spójny.
+- Klip 1 pokazuje SAM strój (bez dziecka), jak u konkurencji. Po wygenerowaniu 1B użyj jej jako referencji kostiumu (image 2) w klipach 2 i 3, gdzie strój ma już dziecko – kostium zostanie spójny.
 - Sprawdź każdą klatkę obok klatki konkurencji: kadr, wielkość dziecka, poza, kierunek światła i cień.
 - Wideo zawsze najpierw Seedance 480p; dopiero gdy odrzuci – ten sam prompt w Kling 3.0. Topaz 1080p na końcu.
 - Napis z konkurencji („The PERFECT baby GIFT…”) i ich muzyki nie kopiujemy – dodaj własny napis po polsku, np. „Idealny prezent dla malucha nie istnie…” i własny podkład.
